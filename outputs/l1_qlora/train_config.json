@@ -1,0 +1,21 @@
+{
+  "model": "./models/SPAR-9B-CPT",
+  "train_jsonl": "./data/cosft_libero_jsonl/train_trunc18.jsonl",
+  "out_dir": "./outputs/l1_qlora",
+  "max_samples": 500,
+  "max_steps": 150,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "max_length": 16384,
+  "lr": 0.0001,
+  "warmup_steps": 10,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "log_every": 1,
+  "save_every": 50,
+  "loss_chunk": 512,
+  "resume_from": "./outputs/l1_qlora/checkpoint-50",
+  "start_step": 50,
+  "skip_reload_check": false
+}

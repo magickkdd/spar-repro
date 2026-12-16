@@ -1,0 +1,44 @@
+[run ] libero_spatial task=0 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t0/tr0 success=False turns=26 exec_steps=220 p50=2903.3ms reason=budget
+[LIBERO] 2/10 libero_spatial/t0/tr1 success=False turns=26 exec_steps=220 p50=2827.4ms reason=budget
+[LIBERO] 3/10 libero_spatial/t0/tr2 success=False turns=25 exec_steps=220 p50=2834.9ms reason=reached
+[LIBERO] 4/10 libero_spatial/t0/tr3 success=False turns=26 exec_steps=220 p50=3080.1ms reason=budget
+[LIBERO] 5/10 libero_spatial/t0/tr4 success=False turns=26 exec_steps=220 p50=2911.8ms reason=budget
+[LIBERO] 6/10 libero_spatial/t0/tr5 success=False turns=25 exec_steps=220 p50=2899.5ms reason=reached
+[LIBERO] 7/10 libero_spatial/t0/tr6 success=False turns=26 exec_steps=220 p50=2918.6ms reason=budget
+[LIBERO] 8/10 libero_spatial/t0/tr7 success=False turns=25 exec_steps=220 p50=2806.3ms reason=budget
+[LIBERO] 9/10 libero_spatial/t0/tr8 success=False turns=26 exec_steps=220 p50=2821.9ms reason=budget
+[LIBERO] 10/10 libero_spatial/t0/tr9 success=False turns=26 exec_steps=220 p50=2825.9ms reason=budget
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 0.00% (0/10)
+  By Suite       : {"libero_spatial": {"success": 0, "total": 10, "sr_pct": 0.0}}
+  Warm P50 / Mean: 2936.35 ms / 2925.08 ms (257 turns)
+  Wall Clock     : 807.5 s
+
+[run ] libero_spatial task=4 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] libero_spatial_t4_tr0_0 turn 33: Remote end closed connection without response
+[LIBERO] 1/10 libero_spatial/t4/tr0 success=False turns=33 exec_steps=127 p50=3513.7ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_spatial_t4_tr1_1 turn 33: Remote end closed connection without response
+[LIBERO] 2/10 libero_spatial/t4/tr1 success=False turns=33 exec_steps=137 p50=3674.5ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_spatial_t4_tr2_2 turn 33: Remote end closed connection without response
+[LIBERO] 3/10 libero_spatial/t4/tr2 success=False turns=33 exec_steps=137 p50=3515.6ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_spatial_t4_tr3_3 turn 33: Remote end closed connection without response
+[LIBERO] 4/10 libero_spatial/t4/tr3 success=False turns=33 exec_steps=127 p50=3613.6ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] 5/10 libero_spatial/t4/tr4 success=False turns=24 exec_steps=220 p50=2896.8ms reason=budget
+[LIBERO] 6/10 libero_spatial/t4/tr5 success=False turns=23 exec_steps=220 p50=2899.2ms reason=budget
+[LIBERO] libero_spatial_t4_tr6_6 turn 33: Remote end closed connection without response
+[LIBERO] 7/10 libero_spatial/t4/tr6 success=False turns=33 exec_steps=136 p50=3516.1ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_spatial_t4_tr7_7 turn 33: Remote end closed connection without response
+[LIBERO] 8/10 libero_spatial/t4/tr7 success=False turns=33 exec_steps=129 p50=3681.6ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_spatial_t4_tr8_8 turn 33: Remote end closed connection without response
+[LIBERO] 9/10 libero_spatial/t4/tr8 success=False turns=33 exec_steps=127 p50=3519.2ms reason=parse_or_infer_error:RemoteDisconnected
+Terminated

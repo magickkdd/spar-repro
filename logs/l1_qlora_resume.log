@@ -1,0 +1,140 @@
+
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/760 [00:00<02:28,  5.12it/s]
+Loading weights:   0%|          | 2/760 [00:00<02:15,  5.59it/s]
+Loading weights:   5%|▍         | 37/760 [00:00<00:06, 114.37it/s]
+Loading weights:   9%|▉         | 68/760 [00:00<00:04, 170.86it/s]
+Loading weights:  13%|█▎        | 101/760 [00:00<00:03, 217.03it/s]
+Loading weights:  19%|█▉        | 146/760 [00:00<00:02, 285.73it/s]
+Loading weights:  24%|██▍       | 182/760 [00:00<00:01, 302.79it/s]
+Loading weights:  28%|██▊       | 215/760 [00:00<00:01, 308.40it/s]
+Loading weights:  33%|███▎      | 254/760 [00:01<00:01, 329.33it/s]
+Loading weights:  38%|███▊      | 292/760 [00:01<00:01, 340.40it/s]
+Loading weights:  43%|████▎     | 328/760 [00:01<00:01, 343.75it/s]
+Loading weights:  48%|████▊     | 363/760 [00:01<00:01, 337.68it/s]
+Loading weights:  52%|█████▎    | 399/760 [00:01<00:01, 340.10it/s]
+Loading weights:  63%|██████▎   | 479/760 [00:01<00:00, 473.80it/s]
+Loading weights: 100%|██████████| 760/760 [00:01<00:00, 446.17it/s]
+gradient_checkpointing True
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+trainable params: 86,556,672 || all params: 9,496,370,416 || trainable%: 0.9115
+EpisodeSFTDataset: 500 episodes from ['./data/cosft_libero_jsonl/train_trunc18.jsonl'] (balance_step_tokens=False, lazy_index=True, visual_aug_prob=0.0, visual_aug_geometric=False)
+step=51 loss=0.2783 lr=8.03e-05 grad_norm=0.092 peak_gib=20.44 tokens_per_s=518.5 step_s=101.6 elapsed_s=101.7
+step=52 loss=0.2485 lr=7.94e-05 grad_norm=0.098 peak_gib=21.04 tokens_per_s=520.8 step_s=100.9 elapsed_s=202.6
+step=53 loss=0.2466 lr=7.85e-05 grad_norm=0.106 peak_gib=21.05 tokens_per_s=520.8 step_s=101.0 elapsed_s=303.7
+step=54 loss=0.2635 lr=7.75e-05 grad_norm=0.088 peak_gib=21.06 tokens_per_s=522.2 step_s=99.5 elapsed_s=403.3
+step=55 loss=0.2713 lr=7.66e-05 grad_norm=0.104 peak_gib=21.09 tokens_per_s=518.8 step_s=101.5 elapsed_s=504.9
+step=56 loss=0.2624 lr=7.56e-05 grad_norm=0.107 peak_gib=21.09 tokens_per_s=518.7 step_s=101.4 elapsed_s=606.3
+step=57 loss=0.2480 lr=7.47e-05 grad_norm=0.091 peak_gib=21.09 tokens_per_s=520.1 step_s=101.2 elapsed_s=707.5
+step=58 loss=0.2588 lr=7.37e-05 grad_norm=0.086 peak_gib=21.09 tokens_per_s=519.6 step_s=101.3 elapsed_s=808.9
+step=59 loss=0.2577 lr=7.27e-05 grad_norm=0.092 peak_gib=21.09 tokens_per_s=519.4 step_s=101.2 elapsed_s=910.2
+step=60 loss=0.2660 lr=7.17e-05 grad_norm=0.088 peak_gib=21.09 tokens_per_s=518.5 step_s=101.6 elapsed_s=1011.8
+step=61 loss=0.2696 lr=7.07e-05 grad_norm=0.077 peak_gib=21.09 tokens_per_s=520.2 step_s=101.2 elapsed_s=1113.1
+step=62 loss=0.2602 lr=6.97e-05 grad_norm=0.096 peak_gib=21.09 tokens_per_s=520.4 step_s=101.2 elapsed_s=1214.3
+step=63 loss=0.2543 lr=6.86e-05 grad_norm=0.073 peak_gib=21.09 tokens_per_s=520.6 step_s=101.2 elapsed_s=1315.5
+step=64 loss=0.2728 lr=6.76e-05 grad_norm=0.079 peak_gib=21.09 tokens_per_s=521.6 step_s=101.0 elapsed_s=1416.6
+step=65 loss=0.2633 lr=6.65e-05 grad_norm=0.080 peak_gib=21.09 tokens_per_s=524.9 step_s=97.8 elapsed_s=1514.4
+step=66 loss=0.2530 lr=6.55e-05 grad_norm=0.080 peak_gib=21.09 tokens_per_s=520.3 step_s=101.2 elapsed_s=1615.6
+step=67 loss=0.2787 lr=6.44e-05 grad_norm=0.084 peak_gib=21.09 tokens_per_s=520.4 step_s=101.2 elapsed_s=1716.9
+step=68 loss=0.2821 lr=6.33e-05 grad_norm=0.083 peak_gib=21.09 tokens_per_s=519.7 step_s=101.3 elapsed_s=1818.2
+step=69 loss=0.2718 lr=6.22e-05 grad_norm=0.085 peak_gib=21.09 tokens_per_s=518.3 step_s=101.7 elapsed_s=1919.9
+step=70 loss=0.2472 lr=6.11e-05 grad_norm=0.104 peak_gib=21.09 tokens_per_s=519.6 step_s=101.2 elapsed_s=2021.2
+step=71 loss=0.2775 lr=6.00e-05 grad_norm=0.081 peak_gib=21.10 tokens_per_s=519.0 step_s=101.5 elapsed_s=2122.8
+step=72 loss=0.2537 lr=5.89e-05 grad_norm=0.086 peak_gib=21.10 tokens_per_s=519.8 step_s=101.4 elapsed_s=2224.2
+step=73 loss=0.2687 lr=5.78e-05 grad_norm=0.091 peak_gib=21.10 tokens_per_s=525.7 step_s=97.6 elapsed_s=2321.8
+step=74 loss=0.2496 lr=5.67e-05 grad_norm=0.090 peak_gib=21.10 tokens_per_s=520.3 step_s=101.1 elapsed_s=2422.9
+step=75 loss=0.2631 lr=5.56e-05 grad_norm=0.082 peak_gib=21.10 tokens_per_s=520.1 step_s=101.2 elapsed_s=2524.2
+step=76 loss=0.2907 lr=5.45e-05 grad_norm=0.083 peak_gib=21.10 tokens_per_s=519.3 step_s=101.5 elapsed_s=2625.7
+step=77 loss=0.2729 lr=5.34e-05 grad_norm=0.099 peak_gib=21.10 tokens_per_s=519.9 step_s=101.3 elapsed_s=2727.0
+step=78 loss=0.2512 lr=5.22e-05 grad_norm=0.098 peak_gib=21.10 tokens_per_s=520.4 step_s=101.2 elapsed_s=2828.2
+step=79 loss=0.2563 lr=5.11e-05 grad_norm=0.097 peak_gib=21.10 tokens_per_s=519.9 step_s=101.3 elapsed_s=2929.5
+step=80 loss=0.2882 lr=5.00e-05 grad_norm=0.101 peak_gib=21.10 tokens_per_s=520.4 step_s=101.2 elapsed_s=3030.8
+step=81 loss=0.2609 lr=4.89e-05 grad_norm=0.092 peak_gib=21.10 tokens_per_s=519.6 step_s=101.3 elapsed_s=3132.1
+step=82 loss=0.2589 lr=4.78e-05 grad_norm=0.105 peak_gib=21.10 tokens_per_s=518.8 step_s=101.5 elapsed_s=3233.6
+step=83 loss=0.2582 lr=4.66e-05 grad_norm=0.085 peak_gib=21.10 tokens_per_s=520.1 step_s=101.2 elapsed_s=3334.9
+step=84 loss=0.2591 lr=4.55e-05 grad_norm=0.098 peak_gib=21.10 tokens_per_s=520.6 step_s=101.1 elapsed_s=3436.0
+step=85 loss=0.2791 lr=4.44e-05 grad_norm=0.090 peak_gib=21.10 tokens_per_s=519.5 step_s=101.4 elapsed_s=3537.5
+step=86 loss=0.2618 lr=4.33e-05 grad_norm=0.097 peak_gib=21.10 tokens_per_s=520.2 step_s=101.2 elapsed_s=3638.8
+step=87 loss=0.2670 lr=4.22e-05 grad_norm=0.102 peak_gib=21.10 tokens_per_s=519.1 step_s=101.3 elapsed_s=3740.1
+step=88 loss=0.2677 lr=4.11e-05 grad_norm=0.095 peak_gib=21.10 tokens_per_s=519.8 step_s=101.2 elapsed_s=3841.4
+step=89 loss=0.2553 lr=4.00e-05 grad_norm=0.100 peak_gib=21.10 tokens_per_s=520.9 step_s=101.1 elapsed_s=3942.5
+step=90 loss=0.2543 lr=3.89e-05 grad_norm=0.111 peak_gib=21.10 tokens_per_s=519.8 step_s=101.3 elapsed_s=4043.9
+step=91 loss=0.2746 lr=3.78e-05 grad_norm=0.108 peak_gib=21.10 tokens_per_s=520.2 step_s=101.1 elapsed_s=4145.0
+step=92 loss=0.2830 lr=3.67e-05 grad_norm=0.088 peak_gib=21.10 tokens_per_s=519.8 step_s=101.3 elapsed_s=4246.4
+step=93 loss=0.2509 lr=3.56e-05 grad_norm=0.087 peak_gib=21.10 tokens_per_s=518.3 step_s=101.5 elapsed_s=4348.0
+step=94 loss=0.2682 lr=3.45e-05 grad_norm=0.092 peak_gib=21.10 tokens_per_s=519.1 step_s=101.5 elapsed_s=4449.5
+step=95 loss=0.2692 lr=3.35e-05 grad_norm=0.099 peak_gib=21.10 tokens_per_s=517.5 step_s=101.9 elapsed_s=4551.5
+step=96 loss=0.2565 lr=3.24e-05 grad_norm=0.094 peak_gib=21.10 tokens_per_s=522.3 step_s=99.4 elapsed_s=4650.9
+step=97 loss=0.2583 lr=3.14e-05 grad_norm=0.101 peak_gib=21.10 tokens_per_s=519.0 step_s=101.5 elapsed_s=4752.5
+step=98 loss=0.2522 lr=3.03e-05 grad_norm=0.090 peak_gib=21.10 tokens_per_s=504.0 step_s=104.4 elapsed_s=4856.9
+step=99 loss=0.2621 lr=2.93e-05 grad_norm=0.096 peak_gib=21.10 tokens_per_s=494.6 step_s=106.6 elapsed_s=4964.3
+step=100 loss=0.2574 lr=2.83e-05 grad_norm=0.100 peak_gib=21.10 tokens_per_s=487.8 step_s=108.0 elapsed_s=5072.3
+step=101 loss=0.2506 lr=2.73e-05 grad_norm=0.098 peak_gib=21.10 tokens_per_s=501.5 step_s=105.0 elapsed_s=5177.8
+step=102 loss=0.2721 lr=2.63e-05 grad_norm=0.097 peak_gib=21.10 tokens_per_s=513.7 step_s=102.6 elapsed_s=5280.4
+step=103 loss=0.2819 lr=2.53e-05 grad_norm=0.109 peak_gib=21.10 tokens_per_s=517.2 step_s=101.9 elapsed_s=5382.3
+step=104 loss=0.2444 lr=2.44e-05 grad_norm=0.107 peak_gib=21.10 tokens_per_s=517.1 step_s=101.8 elapsed_s=5484.1
+step=105 loss=0.2598 lr=2.34e-05 grad_norm=0.106 peak_gib=21.10 tokens_per_s=516.9 step_s=101.8 elapsed_s=5585.9
+step=106 loss=0.2511 lr=2.25e-05 grad_norm=0.107 peak_gib=21.10 tokens_per_s=517.1 step_s=101.8 elapsed_s=5687.8
+step=107 loss=0.2658 lr=2.15e-05 grad_norm=0.110 peak_gib=21.10 tokens_per_s=522.5 step_s=99.4 elapsed_s=5787.3
+step=108 loss=0.2570 lr=2.06e-05 grad_norm=0.104 peak_gib=21.10 tokens_per_s=516.8 step_s=101.9 elapsed_s=5889.3
+step=109 loss=0.2415 lr=1.97e-05 grad_norm=0.097 peak_gib=21.10 tokens_per_s=516.2 step_s=102.1 elapsed_s=5991.4
+step=110 loss=0.2360 lr=1.88e-05 grad_norm=0.103 peak_gib=21.10 tokens_per_s=517.3 step_s=101.6 elapsed_s=6093.0
+step=111 loss=0.2441 lr=1.80e-05 grad_norm=0.102 peak_gib=21.10 tokens_per_s=516.1 step_s=102.1 elapsed_s=6195.2
+step=112 loss=0.2615 lr=1.71e-05 grad_norm=0.115 peak_gib=21.10 tokens_per_s=501.6 step_s=105.1 elapsed_s=6300.3
+step=113 loss=0.2425 lr=1.63e-05 grad_norm=0.098 peak_gib=21.10 tokens_per_s=465.7 step_s=113.1 elapsed_s=6413.7
+step=114 loss=0.2583 lr=1.54e-05 grad_norm=0.099 peak_gib=21.10 tokens_per_s=446.9 step_s=118.0 elapsed_s=6531.7
+step=115 loss=0.2478 lr=1.46e-05 grad_norm=0.098 peak_gib=21.10 tokens_per_s=450.4 step_s=116.9 elapsed_s=6648.7
+step=116 loss=0.2343 lr=1.39e-05 grad_norm=0.102 peak_gib=21.10 tokens_per_s=461.1 step_s=114.2 elapsed_s=6762.9
+step=117 loss=0.2491 lr=1.31e-05 grad_norm=0.098 peak_gib=21.10 tokens_per_s=487.5 step_s=107.9 elapsed_s=6870.9
+step=118 loss=0.2527 lr=1.23e-05 grad_norm=0.099 peak_gib=21.10 tokens_per_s=516.4 step_s=102.0 elapsed_s=6972.9
+step=119 loss=0.2605 lr=1.16e-05 grad_norm=0.109 peak_gib=21.10 tokens_per_s=516.9 step_s=100.5 elapsed_s=7073.5
+step=120 loss=0.2424 lr=1.09e-05 grad_norm=0.100 peak_gib=21.10 tokens_per_s=515.7 step_s=102.1 elapsed_s=7175.7
+step=121 loss=0.2536 lr=1.02e-05 grad_norm=0.107 peak_gib=21.10 tokens_per_s=509.8 step_s=100.7 elapsed_s=7276.4
+step=122 loss=0.2544 lr=9.55e-06 grad_norm=0.105 peak_gib=21.10 tokens_per_s=484.9 step_s=108.6 elapsed_s=7385.3
+step=123 loss=0.2364 lr=8.90e-06 grad_norm=0.120 peak_gib=21.10 tokens_per_s=428.7 step_s=121.2 elapsed_s=7513.3
+step=124 loss=0.2698 lr=8.27e-06 grad_norm=0.105 peak_gib=21.10 tokens_per_s=478.5 step_s=110.0 elapsed_s=7624.3
+step=125 loss=0.2646 lr=7.66e-06 grad_norm=0.116 peak_gib=21.10 tokens_per_s=482.2 step_s=107.8 elapsed_s=7733.8
+step=126 loss=0.2643 lr=7.08e-06 grad_norm=0.109 peak_gib=21.10 tokens_per_s=472.9 step_s=111.3 elapsed_s=7845.1
+step=127 loss=0.2400 lr=6.51e-06 grad_norm=0.110 peak_gib=21.10 tokens_per_s=469.9 step_s=112.0 elapsed_s=7960.0
+step=128 loss=0.2567 lr=5.97e-06 grad_norm=0.108 peak_gib=21.10 tokens_per_s=477.2 step_s=110.4 elapsed_s=8071.0
+step=129 loss=0.2269 lr=5.45e-06 grad_norm=0.110 peak_gib=21.10 tokens_per_s=495.3 step_s=106.2 elapsed_s=8177.4
+step=130 loss=0.2447 lr=4.95e-06 grad_norm=0.107 peak_gib=21.10 tokens_per_s=499.1 step_s=105.5 elapsed_s=8283.5
+step=131 loss=0.2451 lr=4.48e-06 grad_norm=0.122 peak_gib=21.10 tokens_per_s=500.2 step_s=105.3 elapsed_s=8388.8
+step=132 loss=0.2414 lr=4.02e-06 grad_norm=0.121 peak_gib=21.10 tokens_per_s=502.4 step_s=104.8 elapsed_s=8493.6
+step=133 loss=0.2347 lr=3.59e-06 grad_norm=0.111 peak_gib=21.10 tokens_per_s=514.2 step_s=102.4 elapsed_s=8596.1
+step=134 loss=0.2593 lr=3.19e-06 grad_norm=0.114 peak_gib=21.10 tokens_per_s=501.8 step_s=104.9 elapsed_s=8701.1
+step=135 loss=0.2671 lr=2.81e-06 grad_norm=0.113 peak_gib=21.10 tokens_per_s=505.5 step_s=104.1 elapsed_s=8805.3
+step=136 loss=0.2370 lr=2.45e-06 grad_norm=0.110 peak_gib=21.10 tokens_per_s=509.8 step_s=103.3 elapsed_s=8908.9
+step=137 loss=0.2374 lr=2.11e-06 grad_norm=0.116 peak_gib=21.10 tokens_per_s=480.2 step_s=109.6 elapsed_s=9018.5
+step=138 loss=0.2379 lr=1.80e-06 grad_norm=0.120 peak_gib=21.10 tokens_per_s=486.3 step_s=108.3 elapsed_s=9127.2
+step=139 loss=0.2403 lr=1.52e-06 grad_norm=0.118 peak_gib=21.10 tokens_per_s=496.0 step_s=106.1 elapsed_s=9233.4
+step=140 loss=0.2531 lr=1.25e-06 grad_norm=0.115 peak_gib=21.10 tokens_per_s=506.6 step_s=104.0 elapsed_s=9337.4
+step=141 loss=0.2419 lr=1.02e-06 grad_norm=0.119 peak_gib=21.10 tokens_per_s=516.5 step_s=101.9 elapsed_s=9439.3
+step=142 loss=0.2394 lr=8.04e-07 grad_norm=0.112 peak_gib=21.10 tokens_per_s=518.5 step_s=101.4 elapsed_s=9540.7
+step=143 loss=0.2253 lr=6.16e-07 grad_norm=0.105 peak_gib=21.10 tokens_per_s=516.3 step_s=101.9 elapsed_s=9642.6
+step=144 loss=0.2558 lr=4.53e-07 grad_norm=0.131 peak_gib=21.10 tokens_per_s=518.6 step_s=101.5 elapsed_s=9744.2
+step=145 loss=0.2462 lr=3.14e-07 grad_norm=0.125 peak_gib=21.10 tokens_per_s=501.0 step_s=105.1 elapsed_s=9849.4
+step=146 loss=0.2417 lr=2.01e-07 grad_norm=0.118 peak_gib=21.10 tokens_per_s=520.0 step_s=101.3 elapsed_s=9950.7
+step=147 loss=0.2474 lr=1.13e-07 grad_norm=0.118 peak_gib=21.10 tokens_per_s=520.7 step_s=101.1 elapsed_s=10051.9
+step=148 loss=0.2540 lr=5.03e-08 grad_norm=0.122 peak_gib=21.10 tokens_per_s=518.1 step_s=101.6 elapsed_s=10153.5
+step=149 loss=0.2556 lr=1.26e-08 grad_norm=0.119 peak_gib=21.10 tokens_per_s=486.1 step_s=108.3 elapsed_s=10261.9
+step=150 loss=0.2547 lr=0.00e+00 grad_norm=0.117 peak_gib=21.10 tokens_per_s=501.8 step_s=105.0 elapsed_s=10367.0
+
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/760 [00:00<02:26,  5.18it/s]
+Loading weights:   0%|          | 2/760 [00:00<02:45,  4.57it/s]
+Loading weights:   6%|▌         | 42/760 [00:00<00:06, 112.71it/s]
+Loading weights:  11%|█         | 80/760 [00:00<00:03, 185.00it/s]
+Loading weights:  15%|█▌        | 116/760 [00:00<00:02, 233.53it/s]
+Loading weights:  20%|█▉        | 149/760 [00:00<00:02, 257.38it/s]
+Loading weights:  25%|██▍       | 187/760 [00:00<00:01, 289.07it/s]
+Loading weights:  30%|██▉       | 225/760 [00:01<00:01, 313.50it/s]
+Loading weights:  34%|███▍      | 259/760 [00:01<00:01, 314.53it/s]
+Loading weights:  40%|███▉      | 302/760 [00:01<00:01, 344.83it/s]
+Loading weights:  44%|████▍     | 338/760 [00:01<00:01, 341.50it/s]
+Loading weights:  49%|████▉     | 373/760 [00:01<00:01, 330.44it/s]
+Loading weights:  54%|█████▍    | 413/760 [00:01<00:01, 344.79it/s]
+Loading weights:  79%|███████▊  | 597/760 [00:01<00:00, 771.30it/s]
+Loading weights: 100%|██████████| 760/760 [00:01<00:00, 434.22it/s]
+adapter_reload loss=14.4184 lora_params=496 lora_absmax=0.019384 logits_shape=[127, 248320] peak_gib=11.88
+done steps=150 tokens_total=5256927 tokens_per_s=507.0 peak_gib=21.10 wall_s=10368.4

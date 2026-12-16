@@ -1,0 +1,394 @@
+[run ] libero_spatial task=0 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t0/tr0 success=True turns=14 exec_steps=108 p50=1196.0ms reason=success
+[LIBERO] 2/50 libero_spatial/t0/tr1 success=True turns=18 exec_steps=157 p50=1216.5ms reason=success
+[LIBERO] 3/50 libero_spatial/t0/tr2 success=True turns=19 exec_steps=168 p50=1219.3ms reason=success
+[LIBERO] 4/50 libero_spatial/t0/tr3 success=True turns=11 exec_steps=95 p50=1190.7ms reason=success
+[LIBERO] 5/50 libero_spatial/t0/tr4 success=True turns=14 exec_steps=109 p50=1217.2ms reason=success
+[LIBERO] 6/50 libero_spatial/t0/tr5 success=True turns=19 exec_steps=155 p50=1227.8ms reason=success
+[LIBERO] 7/50 libero_spatial/t0/tr6 success=True turns=13 exec_steps=104 p50=1178.6ms reason=success
+[LIBERO] 8/50 libero_spatial/t0/tr7 success=True turns=14 exec_steps=112 p50=1180.2ms reason=success
+[LIBERO] 9/50 libero_spatial/t0/tr8 success=True turns=14 exec_steps=115 p50=1212.9ms reason=success
+[LIBERO] 10/50 libero_spatial/t0/tr9 success=False turns=21 exec_steps=220 p50=1226.0ms reason=reached
+[LIBERO] 11/50 libero_spatial/t0/tr10 success=True turns=14 exec_steps=116 p50=1231.1ms reason=success
+[LIBERO] 12/50 libero_spatial/t0/tr11 success=True turns=14 exec_steps=113 p50=1195.7ms reason=success
+[LIBERO] 13/50 libero_spatial/t0/tr12 success=True turns=14 exec_steps=115 p50=1204.5ms reason=success
+[LIBERO] 14/50 libero_spatial/t0/tr13 success=True turns=19 exec_steps=163 p50=1234.6ms reason=success
+[LIBERO] 15/50 libero_spatial/t0/tr14 success=True turns=19 exec_steps=166 p50=1226.8ms reason=success
+[LIBERO] 16/50 libero_spatial/t0/tr15 success=True turns=12 exec_steps=95 p50=1214.1ms reason=success
+[LIBERO] 17/50 libero_spatial/t0/tr16 success=False turns=23 exec_steps=220 p50=1236.2ms reason=budget
+[LIBERO] 18/50 libero_spatial/t0/tr17 success=True turns=21 exec_steps=210 p50=1254.4ms reason=success
+[LIBERO] 19/50 libero_spatial/t0/tr18 success=True turns=14 exec_steps=113 p50=1211.3ms reason=success
+[LIBERO] 20/50 libero_spatial/t0/tr19 success=True turns=14 exec_steps=118 p50=1192.6ms reason=success
+[LIBERO] 21/50 libero_spatial/t0/tr20 success=True turns=17 exec_steps=143 p50=1203.1ms reason=success
+[LIBERO] 22/50 libero_spatial/t0/tr21 success=False turns=35 exec_steps=193 p50=1204.0ms reason=max_turns
+[LIBERO] 23/50 libero_spatial/t0/tr22 success=True turns=14 exec_steps=126 p50=1213.0ms reason=success
+[LIBERO] 24/50 libero_spatial/t0/tr23 success=True turns=14 exec_steps=116 p50=1208.8ms reason=success
+[LIBERO] 25/50 libero_spatial/t0/tr24 success=True turns=19 exec_steps=164 p50=1265.4ms reason=success
+[LIBERO] 26/50 libero_spatial/t0/tr25 success=True turns=14 exec_steps=109 p50=1204.2ms reason=success
+[LIBERO] 27/50 libero_spatial/t0/tr26 success=True turns=14 exec_steps=119 p50=1213.0ms reason=success
+[LIBERO] 28/50 libero_spatial/t0/tr27 success=True turns=14 exec_steps=107 p50=1202.8ms reason=success
+[LIBERO] 29/50 libero_spatial/t0/tr28 success=True turns=13 exec_steps=106 p50=1228.7ms reason=success
+[LIBERO] 30/50 libero_spatial/t0/tr29 success=False turns=22 exec_steps=220 p50=1130.8ms reason=budget
+[LIBERO] 31/50 libero_spatial/t0/tr30 success=True turns=14 exec_steps=121 p50=1225.0ms reason=success
+[LIBERO] 32/50 libero_spatial/t0/tr31 success=True turns=14 exec_steps=115 p50=1220.6ms reason=success
+[LIBERO] 33/50 libero_spatial/t0/tr32 success=True turns=17 exec_steps=143 p50=1209.6ms reason=success
+[LIBERO] 34/50 libero_spatial/t0/tr33 success=True turns=14 exec_steps=112 p50=1189.6ms reason=success
+[LIBERO] 35/50 libero_spatial/t0/tr34 success=True turns=14 exec_steps=107 p50=1209.3ms reason=success
+[LIBERO] 36/50 libero_spatial/t0/tr35 success=True turns=14 exec_steps=106 p50=1228.2ms reason=success
+[LIBERO] 37/50 libero_spatial/t0/tr36 success=False turns=31 exec_steps=220 p50=1221.9ms reason=budget
+[LIBERO] 38/50 libero_spatial/t0/tr37 success=True turns=14 exec_steps=112 p50=1225.6ms reason=success
+[LIBERO] 39/50 libero_spatial/t0/tr38 success=False turns=23 exec_steps=220 p50=1225.9ms reason=budget
+[LIBERO] 40/50 libero_spatial/t0/tr39 success=True turns=13 exec_steps=105 p50=1199.9ms reason=success
+[LIBERO] 41/50 libero_spatial/t0/tr40 success=True turns=14 exec_steps=112 p50=1195.0ms reason=success
+[LIBERO] 42/50 libero_spatial/t0/tr41 success=True turns=13 exec_steps=106 p50=1232.0ms reason=success
+[LIBERO] 43/50 libero_spatial/t0/tr42 success=True turns=14 exec_steps=113 p50=1191.0ms reason=success
+[LIBERO] 44/50 libero_spatial/t0/tr43 success=True turns=18 exec_steps=158 p50=1215.2ms reason=success
+[LIBERO] 45/50 libero_spatial/t0/tr44 success=True turns=14 exec_steps=113 p50=1229.4ms reason=success
+[LIBERO] 46/50 libero_spatial/t0/tr45 success=True turns=12 exec_steps=99 p50=1219.2ms reason=success
+[LIBERO] 47/50 libero_spatial/t0/tr46 success=True turns=14 exec_steps=119 p50=1212.0ms reason=success
+[LIBERO] 48/50 libero_spatial/t0/tr47 success=True turns=14 exec_steps=110 p50=1206.2ms reason=success
+[LIBERO] 49/50 libero_spatial/t0/tr48 success=True turns=14 exec_steps=115 p50=1212.0ms reason=success
+[LIBERO] 50/50 libero_spatial/t0/tr49 success=True turns=13 exec_steps=103 p50=1215.1ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 88.00% (44/50)
+  By Suite       : {"libero_spatial": {"success": 44, "total": 50, "sr_pct": 88.0}}
+  Warm P50 / Mean: 1220.58 ms / 1210.93 ms (805 turns)
+  Wall Clock     : 1175.3 s
+
+[run ] libero_spatial task=1 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t1/tr0 success=True turns=17 exec_steps=163 p50=1211.9ms reason=success
+[LIBERO] 2/50 libero_spatial/t1/tr1 success=True turns=22 exec_steps=206 p50=1221.2ms reason=success
+[LIBERO] 3/50 libero_spatial/t1/tr2 success=True turns=17 exec_steps=160 p50=1190.3ms reason=success
+[LIBERO] 4/50 libero_spatial/t1/tr3 success=True turns=17 exec_steps=154 p50=1212.9ms reason=success
+[LIBERO] 5/50 libero_spatial/t1/tr4 success=True turns=17 exec_steps=160 p50=1201.1ms reason=success
+[LIBERO] 6/50 libero_spatial/t1/tr5 success=True turns=17 exec_steps=160 p50=1231.0ms reason=success
+[LIBERO] 7/50 libero_spatial/t1/tr6 success=True turns=18 exec_steps=170 p50=1193.8ms reason=success
+[LIBERO] 8/50 libero_spatial/t1/tr7 success=True turns=17 exec_steps=159 p50=1202.4ms reason=success
+[LIBERO] 9/50 libero_spatial/t1/tr8 success=True turns=17 exec_steps=157 p50=1214.1ms reason=success
+[LIBERO] 10/50 libero_spatial/t1/tr9 success=True turns=17 exec_steps=148 p50=1178.6ms reason=success
+[LIBERO] 11/50 libero_spatial/t1/tr10 success=True turns=17 exec_steps=156 p50=1223.2ms reason=success
+[LIBERO] 12/50 libero_spatial/t1/tr11 success=True turns=17 exec_steps=157 p50=1219.6ms reason=success
+[LIBERO] 13/50 libero_spatial/t1/tr12 success=True turns=17 exec_steps=154 p50=1212.2ms reason=success
+[LIBERO] 14/50 libero_spatial/t1/tr13 success=True turns=17 exec_steps=155 p50=1200.7ms reason=success
+[LIBERO] 15/50 libero_spatial/t1/tr14 success=True turns=17 exec_steps=153 p50=1211.9ms reason=success
+[LIBERO] 16/50 libero_spatial/t1/tr15 success=True turns=17 exec_steps=153 p50=1219.5ms reason=success
+[LIBERO] 17/50 libero_spatial/t1/tr16 success=True turns=17 exec_steps=160 p50=1211.5ms reason=success
+[LIBERO] 18/50 libero_spatial/t1/tr17 success=True turns=17 exec_steps=156 p50=1221.9ms reason=success
+[LIBERO] 19/50 libero_spatial/t1/tr18 success=True turns=18 exec_steps=173 p50=1229.5ms reason=success
+[LIBERO] 20/50 libero_spatial/t1/tr19 success=True turns=17 exec_steps=153 p50=1219.2ms reason=success
+[LIBERO] 21/50 libero_spatial/t1/tr20 success=True turns=17 exec_steps=158 p50=1212.5ms reason=success
+[LIBERO] 22/50 libero_spatial/t1/tr21 success=True turns=17 exec_steps=155 p50=1217.4ms reason=success
+[LIBERO] 23/50 libero_spatial/t1/tr22 success=True turns=18 exec_steps=166 p50=1226.7ms reason=success
+[LIBERO] 24/50 libero_spatial/t1/tr23 success=True turns=17 exec_steps=155 p50=1202.3ms reason=success
+[LIBERO] 25/50 libero_spatial/t1/tr24 success=True turns=17 exec_steps=158 p50=1217.9ms reason=success
+[LIBERO] 26/50 libero_spatial/t1/tr25 success=True turns=17 exec_steps=154 p50=1220.4ms reason=success
+[LIBERO] 27/50 libero_spatial/t1/tr26 success=True turns=17 exec_steps=153 p50=1197.2ms reason=success
+[LIBERO] 28/50 libero_spatial/t1/tr27 success=True turns=17 exec_steps=166 p50=1227.0ms reason=success
+[LIBERO] 29/50 libero_spatial/t1/tr28 success=True turns=17 exec_steps=151 p50=1205.1ms reason=success
+[LIBERO] 30/50 libero_spatial/t1/tr29 success=True turns=17 exec_steps=151 p50=1230.2ms reason=success
+[LIBERO] 31/50 libero_spatial/t1/tr30 success=True turns=17 exec_steps=154 p50=1216.3ms reason=success
+[LIBERO] 32/50 libero_spatial/t1/tr31 success=True turns=17 exec_steps=154 p50=1184.8ms reason=success
+[LIBERO] 33/50 libero_spatial/t1/tr32 success=True turns=17 exec_steps=156 p50=1225.3ms reason=success
+[LIBERO] 34/50 libero_spatial/t1/tr33 success=True turns=17 exec_steps=162 p50=1223.5ms reason=success
+[LIBERO] 35/50 libero_spatial/t1/tr34 success=True turns=17 exec_steps=154 p50=1213.7ms reason=success
+[LIBERO] 36/50 libero_spatial/t1/tr35 success=True turns=17 exec_steps=157 p50=1216.8ms reason=success
+[LIBERO] 37/50 libero_spatial/t1/tr36 success=True turns=17 exec_steps=163 p50=1215.3ms reason=success
+[LIBERO] 38/50 libero_spatial/t1/tr37 success=True turns=17 exec_steps=156 p50=1212.5ms reason=success
+[LIBERO] 39/50 libero_spatial/t1/tr38 success=True turns=18 exec_steps=173 p50=1220.2ms reason=success
+[LIBERO] 40/50 libero_spatial/t1/tr39 success=True turns=18 exec_steps=160 p50=1238.8ms reason=success
+[LIBERO] 41/50 libero_spatial/t1/tr40 success=True turns=17 exec_steps=158 p50=1208.4ms reason=success
+[LIBERO] 42/50 libero_spatial/t1/tr41 success=True turns=18 exec_steps=166 p50=1238.4ms reason=success
+[LIBERO] 43/50 libero_spatial/t1/tr42 success=True turns=18 exec_steps=159 p50=1219.9ms reason=success
+[LIBERO] 44/50 libero_spatial/t1/tr43 success=True turns=17 exec_steps=149 p50=1208.8ms reason=success
+[LIBERO] 45/50 libero_spatial/t1/tr44 success=True turns=18 exec_steps=162 p50=1189.4ms reason=success
+[LIBERO] 46/50 libero_spatial/t1/tr45 success=True turns=18 exec_steps=172 p50=1224.1ms reason=success
+[LIBERO] 47/50 libero_spatial/t1/tr46 success=True turns=17 exec_steps=155 p50=1211.8ms reason=success
+[LIBERO] 48/50 libero_spatial/t1/tr47 success=True turns=17 exec_steps=164 p50=1198.0ms reason=success
+[LIBERO] 49/50 libero_spatial/t1/tr48 success=True turns=17 exec_steps=159 p50=1204.5ms reason=success
+[LIBERO] 50/50 libero_spatial/t1/tr49 success=True turns=17 exec_steps=159 p50=1229.6ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (50/50)
+  By Suite       : {"libero_spatial": {"success": 50, "total": 50, "sr_pct": 100.0}}
+  Warm P50 / Mean: 1217.35 ms / 1207.76 ms (864 turns)
+  Wall Clock     : 1261.2 s
+
+[run ] libero_spatial task=2 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t2/tr0 success=True turns=14 exec_steps=118 p50=1180.6ms reason=success
+[LIBERO] 2/50 libero_spatial/t2/tr1 success=True turns=13 exec_steps=111 p50=1222.4ms reason=success
+[LIBERO] 3/50 libero_spatial/t2/tr2 success=True turns=13 exec_steps=113 p50=1177.2ms reason=success
+[LIBERO] 4/50 libero_spatial/t2/tr3 success=True turns=12 exec_steps=107 p50=1195.7ms reason=success
+[LIBERO] 5/50 libero_spatial/t2/tr4 success=False turns=24 exec_steps=220 p50=1227.5ms reason=budget
+[LIBERO] 6/50 libero_spatial/t2/tr5 success=True turns=14 exec_steps=130 p50=1184.0ms reason=success
+[LIBERO] 7/50 libero_spatial/t2/tr6 success=True turns=13 exec_steps=110 p50=1224.8ms reason=success
+[LIBERO] 8/50 libero_spatial/t2/tr7 success=True turns=13 exec_steps=111 p50=1203.6ms reason=success
+[LIBERO] 9/50 libero_spatial/t2/tr8 success=True turns=13 exec_steps=110 p50=1190.0ms reason=success
+[LIBERO] 10/50 libero_spatial/t2/tr9 success=True turns=13 exec_steps=113 p50=1202.3ms reason=success
+[LIBERO] 11/50 libero_spatial/t2/tr10 success=True turns=13 exec_steps=111 p50=1189.3ms reason=success
+[LIBERO] 12/50 libero_spatial/t2/tr11 success=True turns=16 exec_steps=147 p50=1191.3ms reason=success
+[LIBERO] 13/50 libero_spatial/t2/tr12 success=True turns=13 exec_steps=114 p50=1203.7ms reason=success
+[LIBERO] 14/50 libero_spatial/t2/tr13 success=True turns=12 exec_steps=104 p50=1211.9ms reason=success
+[LIBERO] 15/50 libero_spatial/t2/tr14 success=True turns=13 exec_steps=113 p50=1202.0ms reason=success
+[LIBERO] 16/50 libero_spatial/t2/tr15 success=True turns=12 exec_steps=108 p50=1230.0ms reason=success
+[LIBERO] 17/50 libero_spatial/t2/tr16 success=True turns=12 exec_steps=106 p50=1196.5ms reason=success
+[LIBERO] 18/50 libero_spatial/t2/tr17 success=True turns=14 exec_steps=121 p50=1189.9ms reason=success
+[LIBERO] 19/50 libero_spatial/t2/tr18 success=True turns=20 exec_steps=167 p50=1200.3ms reason=success
+[LIBERO] 20/50 libero_spatial/t2/tr19 success=True turns=13 exec_steps=108 p50=1182.1ms reason=success
+[LIBERO] 21/50 libero_spatial/t2/tr20 success=True turns=12 exec_steps=109 p50=1197.7ms reason=success
+[LIBERO] 22/50 libero_spatial/t2/tr21 success=True turns=12 exec_steps=102 p50=1186.2ms reason=success
+[LIBERO] 23/50 libero_spatial/t2/tr22 success=True turns=12 exec_steps=103 p50=1197.5ms reason=success
+[LIBERO] 24/50 libero_spatial/t2/tr23 success=True turns=12 exec_steps=103 p50=1203.6ms reason=success
+[LIBERO] 25/50 libero_spatial/t2/tr24 success=True turns=23 exec_steps=183 p50=1241.8ms reason=success
+[LIBERO] 26/50 libero_spatial/t2/tr25 success=True turns=12 exec_steps=105 p50=1189.5ms reason=success
+[LIBERO] 27/50 libero_spatial/t2/tr26 success=True turns=12 exec_steps=113 p50=1204.2ms reason=success
+[LIBERO] 28/50 libero_spatial/t2/tr27 success=True turns=12 exec_steps=108 p50=1198.2ms reason=success
+[LIBERO] 29/50 libero_spatial/t2/tr28 success=True turns=13 exec_steps=118 p50=1206.3ms reason=success
+[LIBERO] 30/50 libero_spatial/t2/tr29 success=True turns=12 exec_steps=112 p50=1202.5ms reason=success
+[LIBERO] 31/50 libero_spatial/t2/tr30 success=True turns=12 exec_steps=102 p50=1212.7ms reason=success
+[LIBERO] 32/50 libero_spatial/t2/tr31 success=True turns=13 exec_steps=112 p50=1201.8ms reason=success
+[LIBERO] 33/50 libero_spatial/t2/tr32 success=True turns=12 exec_steps=108 p50=1190.2ms reason=success
+[LIBERO] 34/50 libero_spatial/t2/tr33 success=True turns=13 exec_steps=114 p50=1193.6ms reason=success
+[LIBERO] 35/50 libero_spatial/t2/tr34 success=True turns=12 exec_steps=105 p50=1198.2ms reason=success
+[LIBERO] 36/50 libero_spatial/t2/tr35 success=True turns=12 exec_steps=104 p50=1204.5ms reason=success
+[LIBERO] 37/50 libero_spatial/t2/tr36 success=True turns=14 exec_steps=120 p50=1202.4ms reason=success
+[LIBERO] 38/50 libero_spatial/t2/tr37 success=True turns=12 exec_steps=105 p50=1191.2ms reason=success
+[LIBERO] 39/50 libero_spatial/t2/tr38 success=False turns=25 exec_steps=220 p50=1207.2ms reason=budget
+[LIBERO] 40/50 libero_spatial/t2/tr39 success=True turns=14 exec_steps=118 p50=1201.8ms reason=success
+[LIBERO] 41/50 libero_spatial/t2/tr40 success=True turns=12 exec_steps=103 p50=1195.9ms reason=success
+[LIBERO] 42/50 libero_spatial/t2/tr41 success=True turns=12 exec_steps=104 p50=1196.0ms reason=success
+[LIBERO] 43/50 libero_spatial/t2/tr42 success=True turns=12 exec_steps=100 p50=1220.7ms reason=success
+[LIBERO] 44/50 libero_spatial/t2/tr43 success=True turns=12 exec_steps=104 p50=1201.6ms reason=success
+[LIBERO] 45/50 libero_spatial/t2/tr44 success=True turns=12 exec_steps=110 p50=1210.0ms reason=success
+[LIBERO] 46/50 libero_spatial/t2/tr45 success=True turns=13 exec_steps=121 p50=1187.4ms reason=success
+[LIBERO] 47/50 libero_spatial/t2/tr46 success=True turns=12 exec_steps=108 p50=1209.2ms reason=success
+[LIBERO] 48/50 libero_spatial/t2/tr47 success=True turns=12 exec_steps=109 p50=1226.8ms reason=success
+[LIBERO] 49/50 libero_spatial/t2/tr48 success=True turns=12 exec_steps=107 p50=1169.8ms reason=success
+[LIBERO] 50/50 libero_spatial/t2/tr49 success=True turns=12 exec_steps=105 p50=1220.0ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 96.00% (48/50)
+  By Suite       : {"libero_spatial": {"success": 48, "total": 50, "sr_pct": 96.0}}
+  Warm P50 / Mean: 1200.00 ms / 1197.93 ms (672 turns)
+  Wall Clock     : 990.1 s
+
+[run ] libero_spatial task=3 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t3/tr0 success=True turns=14 exec_steps=103 p50=1223.2ms reason=success
+[LIBERO] 2/50 libero_spatial/t3/tr1 success=True turns=14 exec_steps=111 p50=1216.5ms reason=success
+[LIBERO] 3/50 libero_spatial/t3/tr2 success=True turns=13 exec_steps=95 p50=1214.1ms reason=success
+[LIBERO] 4/50 libero_spatial/t3/tr3 success=True turns=14 exec_steps=104 p50=1195.2ms reason=success
+[LIBERO] 5/50 libero_spatial/t3/tr4 success=True turns=14 exec_steps=104 p50=1221.2ms reason=success
+[LIBERO] 6/50 libero_spatial/t3/tr5 success=True turns=14 exec_steps=106 p50=1198.0ms reason=success
+[LIBERO] 7/50 libero_spatial/t3/tr6 success=True turns=14 exec_steps=99 p50=1205.5ms reason=success
+[LIBERO] 8/50 libero_spatial/t3/tr7 success=True turns=15 exec_steps=112 p50=1202.5ms reason=success
+[LIBERO] 9/50 libero_spatial/t3/tr8 success=True turns=14 exec_steps=105 p50=1226.2ms reason=success
+[LIBERO] 10/50 libero_spatial/t3/tr9 success=True turns=14 exec_steps=110 p50=1222.9ms reason=success
+[LIBERO] 11/50 libero_spatial/t3/tr10 success=True turns=15 exec_steps=114 p50=1227.5ms reason=success
+[LIBERO] 12/50 libero_spatial/t3/tr11 success=True turns=15 exec_steps=110 p50=1214.2ms reason=success
+[LIBERO] 13/50 libero_spatial/t3/tr12 success=True turns=15 exec_steps=111 p50=1189.4ms reason=success
+[LIBERO] 14/50 libero_spatial/t3/tr13 success=True turns=14 exec_steps=112 p50=1206.1ms reason=success
+[LIBERO] 15/50 libero_spatial/t3/tr14 success=True turns=20 exec_steps=173 p50=1212.5ms reason=success
+[LIBERO] 16/50 libero_spatial/t3/tr15 success=True turns=14 exec_steps=104 p50=1220.3ms reason=success
+[LIBERO] 17/50 libero_spatial/t3/tr16 success=True turns=14 exec_steps=111 p50=1197.0ms reason=success
+[LIBERO] 18/50 libero_spatial/t3/tr17 success=True turns=15 exec_steps=115 p50=1206.4ms reason=success
+[LIBERO] 19/50 libero_spatial/t3/tr18 success=True turns=14 exec_steps=112 p50=1201.2ms reason=success
+[LIBERO] 20/50 libero_spatial/t3/tr19 success=True turns=14 exec_steps=107 p50=1207.1ms reason=success
+[LIBERO] 21/50 libero_spatial/t3/tr20 success=True turns=15 exec_steps=118 p50=1202.1ms reason=success
+[LIBERO] 22/50 libero_spatial/t3/tr21 success=True turns=14 exec_steps=109 p50=1217.4ms reason=success
+[LIBERO] 23/50 libero_spatial/t3/tr22 success=True turns=14 exec_steps=115 p50=1195.5ms reason=success
+[LIBERO] 24/50 libero_spatial/t3/tr23 success=True turns=14 exec_steps=113 p50=1206.3ms reason=success
+[LIBERO] 25/50 libero_spatial/t3/tr24 success=True turns=15 exec_steps=117 p50=1213.1ms reason=success
+[LIBERO] 26/50 libero_spatial/t3/tr25 success=True turns=14 exec_steps=105 p50=1209.6ms reason=success
+[LIBERO] 27/50 libero_spatial/t3/tr26 success=True turns=15 exec_steps=118 p50=1201.8ms reason=success
+[LIBERO] 28/50 libero_spatial/t3/tr27 success=True turns=14 exec_steps=101 p50=1213.0ms reason=success
+[LIBERO] 29/50 libero_spatial/t3/tr28 success=True turns=15 exec_steps=112 p50=1200.7ms reason=success
+[LIBERO] 30/50 libero_spatial/t3/tr29 success=True turns=13 exec_steps=95 p50=1200.4ms reason=success
+[LIBERO] 31/50 libero_spatial/t3/tr30 success=True turns=15 exec_steps=115 p50=1201.7ms reason=success
+[LIBERO] 32/50 libero_spatial/t3/tr31 success=True turns=14 exec_steps=112 p50=1226.3ms reason=success
+[LIBERO] 33/50 libero_spatial/t3/tr32 success=True turns=13 exec_steps=94 p50=1178.0ms reason=success
+[LIBERO] 34/50 libero_spatial/t3/tr33 success=True turns=15 exec_steps=108 p50=1239.2ms reason=success
+[LIBERO] 35/50 libero_spatial/t3/tr34 success=True turns=14 exec_steps=109 p50=1189.4ms reason=success
+[LIBERO] 36/50 libero_spatial/t3/tr35 success=True turns=14 exec_steps=106 p50=1232.7ms reason=success
+[LIBERO] 37/50 libero_spatial/t3/tr36 success=True turns=15 exec_steps=119 p50=1202.3ms reason=success
+[LIBERO] 38/50 libero_spatial/t3/tr37 success=True turns=15 exec_steps=115 p50=1218.1ms reason=success
+[LIBERO] 39/50 libero_spatial/t3/tr38 success=True turns=14 exec_steps=109 p50=1222.2ms reason=success
+[LIBERO] 40/50 libero_spatial/t3/tr39 success=True turns=14 exec_steps=112 p50=1197.3ms reason=success
+[LIBERO] 41/50 libero_spatial/t3/tr40 success=True turns=14 exec_steps=111 p50=1219.9ms reason=success
+[LIBERO] 42/50 libero_spatial/t3/tr41 success=True turns=13 exec_steps=97 p50=1216.0ms reason=success
+[LIBERO] 43/50 libero_spatial/t3/tr42 success=True turns=14 exec_steps=109 p50=1207.9ms reason=success
+[LIBERO] 44/50 libero_spatial/t3/tr43 success=True turns=15 exec_steps=120 p50=1229.9ms reason=success
+[LIBERO] 45/50 libero_spatial/t3/tr44 success=True turns=14 exec_steps=108 p50=1217.1ms reason=success
+[LIBERO] 46/50 libero_spatial/t3/tr45 success=True turns=14 exec_steps=103 p50=1199.1ms reason=success
+[LIBERO] 47/50 libero_spatial/t3/tr46 success=True turns=14 exec_steps=108 p50=1208.2ms reason=success
+[LIBERO] 48/50 libero_spatial/t3/tr47 success=True turns=14 exec_steps=104 p50=1219.5ms reason=success
+[LIBERO] 49/50 libero_spatial/t3/tr48 success=True turns=15 exec_steps=114 p50=1231.4ms reason=success
+[LIBERO] 50/50 libero_spatial/t3/tr49 success=True turns=14 exec_steps=105 p50=1194.5ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (50/50)
+  By Suite       : {"libero_spatial": {"success": 50, "total": 50, "sr_pct": 100.0}}
+  Warm P50 / Mean: 1203.10 ms / 1208.54 ms (717 turns)
+  Wall Clock     : 1055.0 s
+
+[run ] libero_spatial task=4 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t4/tr0 success=True turns=16 exec_steps=137 p50=1198.4ms reason=success
+[LIBERO] 2/50 libero_spatial/t4/tr1 success=True turns=17 exec_steps=150 p50=1242.7ms reason=success
+[LIBERO] 3/50 libero_spatial/t4/tr2 success=True turns=16 exec_steps=139 p50=1227.9ms reason=success
+[LIBERO] 4/50 libero_spatial/t4/tr3 success=True turns=17 exec_steps=146 p50=1178.5ms reason=success
+[LIBERO] 5/50 libero_spatial/t4/tr4 success=True turns=17 exec_steps=140 p50=1226.7ms reason=success
+[LIBERO] 6/50 libero_spatial/t4/tr5 success=True turns=16 exec_steps=138 p50=1210.3ms reason=success
+[LIBERO] 7/50 libero_spatial/t4/tr6 success=True turns=16 exec_steps=139 p50=1233.6ms reason=success
+[LIBERO] 8/50 libero_spatial/t4/tr7 success=False turns=22 exec_steps=220 p50=1253.1ms reason=stopped
+[LIBERO] 9/50 libero_spatial/t4/tr8 success=True turns=16 exec_steps=138 p50=1229.4ms reason=success
+[LIBERO] 10/50 libero_spatial/t4/tr9 success=True turns=17 exec_steps=138 p50=1203.5ms reason=success
+[LIBERO] 11/50 libero_spatial/t4/tr10 success=True turns=17 exec_steps=143 p50=1222.4ms reason=success
+[LIBERO] 12/50 libero_spatial/t4/tr11 success=False turns=22 exec_steps=220 p50=1274.0ms reason=budget
+[LIBERO] 13/50 libero_spatial/t4/tr12 success=False turns=23 exec_steps=220 p50=1206.5ms reason=budget
+[LIBERO] 14/50 libero_spatial/t4/tr13 success=False turns=23 exec_steps=220 p50=1262.6ms reason=budget
+[LIBERO] 15/50 libero_spatial/t4/tr14 success=True turns=16 exec_steps=132 p50=1209.3ms reason=success
+[LIBERO] 16/50 libero_spatial/t4/tr15 success=True turns=16 exec_steps=136 p50=1225.7ms reason=success
+[LIBERO] 17/50 libero_spatial/t4/tr16 success=False turns=23 exec_steps=220 p50=1231.9ms reason=budget
+[LIBERO] 18/50 libero_spatial/t4/tr17 success=True turns=17 exec_steps=145 p50=1188.5ms reason=success
+[LIBERO] 19/50 libero_spatial/t4/tr18 success=True turns=16 exec_steps=138 p50=1227.3ms reason=success
+[LIBERO] 20/50 libero_spatial/t4/tr19 success=True turns=16 exec_steps=136 p50=1239.9ms reason=success
+[LIBERO] 21/50 libero_spatial/t4/tr20 success=True turns=17 exec_steps=144 p50=1213.1ms reason=success
+[LIBERO] 22/50 libero_spatial/t4/tr21 success=True turns=17 exec_steps=137 p50=1217.5ms reason=success
+[LIBERO] 23/50 libero_spatial/t4/tr22 success=True turns=17 exec_steps=139 p50=1230.4ms reason=success
+[LIBERO] 24/50 libero_spatial/t4/tr23 success=True turns=17 exec_steps=146 p50=1241.5ms reason=success
+[LIBERO] 25/50 libero_spatial/t4/tr24 success=True turns=16 exec_steps=140 p50=1217.3ms reason=success
+[LIBERO] 26/50 libero_spatial/t4/tr25 success=True turns=16 exec_steps=137 p50=1209.8ms reason=success
+[LIBERO] 27/50 libero_spatial/t4/tr26 success=False turns=24 exec_steps=220 p50=1222.2ms reason=budget
+[LIBERO] 28/50 libero_spatial/t4/tr27 success=True turns=18 exec_steps=159 p50=1230.3ms reason=success
+[LIBERO] 29/50 libero_spatial/t4/tr28 success=False turns=21 exec_steps=220 p50=1259.7ms reason=budget
+[LIBERO] 30/50 libero_spatial/t4/tr29 success=True turns=17 exec_steps=137 p50=1231.0ms reason=success
+[LIBERO] 31/50 libero_spatial/t4/tr30 success=False turns=23 exec_steps=220 p50=1212.5ms reason=budget
+[LIBERO] 32/50 libero_spatial/t4/tr31 success=True turns=17 exec_steps=138 p50=1225.5ms reason=success
+[LIBERO] 33/50 libero_spatial/t4/tr32 success=True turns=16 exec_steps=126 p50=1211.6ms reason=success
+[LIBERO] 34/50 libero_spatial/t4/tr33 success=False turns=22 exec_steps=220 p50=1262.3ms reason=budget
+[LIBERO] 35/50 libero_spatial/t4/tr34 success=True turns=16 exec_steps=143 p50=1213.5ms reason=success
+[LIBERO] 36/50 libero_spatial/t4/tr35 success=True turns=18 exec_steps=162 p50=1216.5ms reason=success
+[LIBERO] 37/50 libero_spatial/t4/tr36 success=True turns=22 exec_steps=207 p50=1225.7ms reason=success
+[LIBERO] 38/50 libero_spatial/t4/tr37 success=False turns=21 exec_steps=220 p50=1266.9ms reason=budget
+[LIBERO] 39/50 libero_spatial/t4/tr38 success=True turns=18 exec_steps=151 p50=1212.0ms reason=success
+[LIBERO] 40/50 libero_spatial/t4/tr39 success=True turns=16 exec_steps=138 p50=1215.5ms reason=success
+[LIBERO] 41/50 libero_spatial/t4/tr40 success=True turns=17 exec_steps=134 p50=1221.3ms reason=success
+[LIBERO] 42/50 libero_spatial/t4/tr41 success=True turns=17 exec_steps=135 p50=1232.0ms reason=success
+[LIBERO] 43/50 libero_spatial/t4/tr42 success=False turns=21 exec_steps=220 p50=1248.5ms reason=stopped
+[LIBERO] 44/50 libero_spatial/t4/tr43 success=True turns=16 exec_steps=141 p50=1203.3ms reason=success
+[LIBERO] 45/50 libero_spatial/t4/tr44 success=True turns=16 exec_steps=138 p50=1187.2ms reason=success
+[LIBERO] 46/50 libero_spatial/t4/tr45 success=False turns=24 exec_steps=220 p50=1211.8ms reason=budget
+[LIBERO] 47/50 libero_spatial/t4/tr46 success=True turns=16 exec_steps=142 p50=1211.4ms reason=success
+[LIBERO] 48/50 libero_spatial/t4/tr47 success=False turns=35 exec_steps=207 p50=1218.3ms reason=max_turns
+[LIBERO] 49/50 libero_spatial/t4/tr48 success=False turns=22 exec_steps=220 p50=1267.4ms reason=budget
+[LIBERO] 50/50 libero_spatial/t4/tr49 success=False turns=23 exec_steps=220 p50=1244.1ms reason=budget
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 70.00% (35/50)
+  By Suite       : {"libero_spatial": {"success": 35, "total": 50, "sr_pct": 70.0}}
+  Warm P50 / Mean: 1230.23 ms / 1219.33 ms (935 turns)
+  Wall Clock     : 1374.7 s
+
+[run ] libero_spatial task=5 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t5/tr0 success=True turns=20 exec_steps=186 p50=1244.1ms reason=success
+[LIBERO] 2/50 libero_spatial/t5/tr1 success=True turns=24 exec_steps=213 p50=1235.4ms reason=success
+[LIBERO] 3/50 libero_spatial/t5/tr2 success=True turns=15 exec_steps=133 p50=1219.9ms reason=success
+[LIBERO] 4/50 libero_spatial/t5/tr3 success=True turns=15 exec_steps=123 p50=1235.1ms reason=success
+[LIBERO] 5/50 libero_spatial/t5/tr4 success=True turns=16 exec_steps=135 p50=1257.5ms reason=success
+[LIBERO] 6/50 libero_spatial/t5/tr5 success=False turns=24 exec_steps=220 p50=1245.0ms reason=reached
+[LIBERO] 7/50 libero_spatial/t5/tr6 success=False turns=25 exec_steps=220 p50=1232.2ms reason=budget
+[LIBERO] 8/50 libero_spatial/t5/tr7 success=True turns=22 exec_steps=189 p50=1252.8ms reason=success
+[LIBERO] 9/50 libero_spatial/t5/tr8 success=False turns=22 exec_steps=220 p50=1235.2ms reason=budget
+[LIBERO] 10/50 libero_spatial/t5/tr9 success=True turns=20 exec_steps=176 p50=1206.9ms reason=success
+[LIBERO] 11/50 libero_spatial/t5/tr10 success=True turns=15 exec_steps=123 p50=1238.2ms reason=success
+[LIBERO] 12/50 libero_spatial/t5/tr11 success=True turns=25 exec_steps=208 p50=1258.6ms reason=success
+[LIBERO] 13/50 libero_spatial/t5/tr12 success=True turns=17 exec_steps=141 p50=1240.7ms reason=success
+[LIBERO] 14/50 libero_spatial/t5/tr13 success=True turns=15 exec_steps=121 p50=1218.4ms reason=success
+[LIBERO] 15/50 libero_spatial/t5/tr14 success=True turns=24 exec_steps=214 p50=1257.8ms reason=success
+[LIBERO] 16/50 libero_spatial/t5/tr15 success=True turns=16 exec_steps=132 p50=1223.8ms reason=success
+[LIBERO] 17/50 libero_spatial/t5/tr16 success=False turns=26 exec_steps=220 p50=1229.4ms reason=budget
+[LIBERO] 18/50 libero_spatial/t5/tr17 success=True turns=16 exec_steps=134 p50=1240.1ms reason=success
+[LIBERO] 19/50 libero_spatial/t5/tr18 success=True turns=15 exec_steps=125 p50=1225.8ms reason=success
+[LIBERO] 20/50 libero_spatial/t5/tr19 success=False turns=25 exec_steps=220 p50=1229.5ms reason=reached
+[LIBERO] 21/50 libero_spatial/t5/tr20 success=False turns=25 exec_steps=220 p50=1243.2ms reason=budget
+[LIBERO] 22/50 libero_spatial/t5/tr21 success=True turns=21 exec_steps=188 p50=1230.2ms reason=success
+[LIBERO] 23/50 libero_spatial/t5/tr22 success=False turns=25 exec_steps=220 p50=1238.0ms reason=budget
+[LIBERO] 24/50 libero_spatial/t5/tr23 success=True turns=15 exec_steps=123 p50=1215.1ms reason=success
+[LIBERO] 25/50 libero_spatial/t5/tr24 success=True turns=15 exec_steps=121 p50=1230.9ms reason=success
+[LIBERO] 26/50 libero_spatial/t5/tr25 success=False turns=27 exec_steps=220 p50=1258.9ms reason=budget
+[LIBERO] 27/50 libero_spatial/t5/tr26 success=True turns=15 exec_steps=130 p50=1216.0ms reason=success
+[LIBERO] 28/50 libero_spatial/t5/tr27 success=True turns=20 exec_steps=192 p50=1251.5ms reason=success
+[LIBERO] 29/50 libero_spatial/t5/tr28 success=True turns=22 exec_steps=188 p50=1263.5ms reason=success
+[LIBERO] 30/50 libero_spatial/t5/tr29 success=True turns=16 exec_steps=133 p50=1230.0ms reason=success
+[LIBERO] 31/50 libero_spatial/t5/tr30 success=True turns=17 exec_steps=132 p50=1267.4ms reason=success
+[LIBERO] 32/50 libero_spatial/t5/tr31 success=True turns=24 exec_steps=208 p50=1240.2ms reason=success
+[LIBERO] 33/50 libero_spatial/t5/tr32 success=False turns=29 exec_steps=220 p50=1234.9ms reason=budget
+[LIBERO] 34/50 libero_spatial/t5/tr33 success=False turns=22 exec_steps=220 p50=1239.7ms reason=reached
+[LIBERO] 35/50 libero_spatial/t5/tr34 success=True turns=22 exec_steps=183 p50=1245.0ms reason=success
+[LIBERO] 36/50 libero_spatial/t5/tr35 success=True turns=21 exec_steps=188 p50=1254.2ms reason=success
+[LIBERO] 37/50 libero_spatial/t5/tr36 success=True turns=15 exec_steps=124 p50=1224.0ms reason=success
+[LIBERO] 38/50 libero_spatial/t5/tr37 success=True turns=15 exec_steps=124 p50=1228.4ms reason=success
+[LIBERO] 39/50 libero_spatial/t5/tr38 success=True turns=25 exec_steps=220 p50=1262.2ms reason=success
+[LIBERO] 40/50 libero_spatial/t5/tr39 success=True turns=20 exec_steps=171 p50=1236.1ms reason=success
+[LIBERO] 41/50 libero_spatial/t5/tr40 success=False turns=24 exec_steps=220 p50=1232.6ms reason=budget
+[LIBERO] 42/50 libero_spatial/t5/tr41 success=True turns=16 exec_steps=136 p50=1198.9ms reason=success
+[LIBERO] 43/50 libero_spatial/t5/tr42 success=False turns=28 exec_steps=220 p50=1228.8ms reason=reached
+[LIBERO] 44/50 libero_spatial/t5/tr43 success=True turns=15 exec_steps=126 p50=1231.8ms reason=success
+[LIBERO] 45/50 libero_spatial/t5/tr44 success=True turns=15 exec_steps=132 p50=1233.6ms reason=success
+[LIBERO] 46/50 libero_spatial/t5/tr45 success=True turns=29 exec_steps=197 p50=1243.3ms reason=success
+[LIBERO] 47/50 libero_spatial/t5/tr46 success=True turns=15 exec_steps=133 p50=1230.2ms reason=success
+[LIBERO] 48/50 libero_spatial/t5/tr47 success=True turns=15 exec_steps=133 p50=1232.9ms reason=success
+[LIBERO] 49/50 libero_spatial/t5/tr48 success=True turns=20 exec_steps=181 p50=1230.6ms reason=success
+[LIBERO] 50/50 libero_spatial/t5/tr49 success=True turns=24 exec_steps=205 p50=1255.7ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 76.00% (38/50)
+  By Suite       : {"libero_spatial": {"success": 38, "total": 50, "sr_pct": 76.0}}
+  Warm P50 / Mean: 1240.73 ms / 1229.99 ms (1009 turns)
+  Wall Clock     : 1490.1 s
+
+[run ] libero_spatial task=6 trials=50
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/50 libero_spatial/t6/tr0 success=True turns=14 exec_steps=121 p50=1196.9ms reason=success
+[LIBERO] 2/50 libero_spatial/t6/tr1 success=True turns=15 exec_steps=123 p50=1180.9ms reason=success
+[LIBERO] 3/50 libero_spatial/t6/tr2 success=True turns=14 exec_steps=140 p50=1175.9ms reason=success
+[LIBERO] 4/50 libero_spatial/t6/tr3 success=True turns=24 exec_steps=178 p50=1203.7ms reason=success
+[LIBERO] 5/50 libero_spatial/t6/tr4 success=True turns=14 exec_steps=132 p50=1178.8ms reason=success
+[LIBERO] 6/50 libero_spatial/t6/tr5 success=False turns=23 exec_steps=220 p50=1205.7ms reason=budget
+[LIBERO] 7/50 libero_spatial/t6/tr6 success=True turns=16 exec_steps=138 p50=1197.4ms reason=success
+[LIBERO] 8/50 libero_spatial/t6/tr7 success=True turns=15 exec_steps=121 p50=1182.2ms reason=success
+[LIBERO] 9/50 libero_spatial/t6/tr8 success=False turns=29 exec_steps=220 p50=1221.6ms reason=budget
+[LIBERO] 10/50 libero_spatial/t6/tr9 success=True turns=16 exec_steps=126 p50=1182.9ms reason=success
+[LIBERO] 11/50 libero_spatial/t6/tr10 success=True turns=15 exec_steps=127 p50=1160.5ms reason=success
+[LIBERO] 12/50 libero_spatial/t6/tr11 success=True turns=16 exec_steps=142 p50=1198.3ms reason=success
+[LIBERO] 13/50 libero_spatial/t6/tr12 success=True turns=15 exec_steps=129 p50=1183.4ms reason=success
+[LIBERO] 14/50 libero_spatial/t6/tr13 success=True turns=15 exec_steps=123 p50=1168.0ms reason=success
+[LIBERO] 15/50 libero_spatial/t6/tr14 success=True turns=15 exec_steps=123 p50=1242.4ms reason=success
+[LIBERO] 16/50 libero_spatial/t6/tr15 success=True turns=15 exec_steps=121 p50=1188.4ms reason=success
+[LIBERO] 17/50 libero_spatial/t6/tr16 success=True turns=14 exec_steps=120 p50=1205.7ms reason=success

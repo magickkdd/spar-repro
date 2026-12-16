@@ -1,0 +1,37 @@
+gradient_checkpointing True
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./l1/train_qlora.py", line 410, in <module>
+    main()
+  File "./l1/train_qlora.py", line 326, in main
+    loss.backward()
+  File ".venv/lib/python3.11/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File ".venv/lib/python3.11/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File ".venv/lib/python3.11/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/utils/checkpoint.py", line 1173, in unpack_hook
+    _run_fn_with_dynamo_disabled(frame.recompute_fn, *args)
+  File ".venv/lib/python3.11/site-packages/torch/_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 1181, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/utils/checkpoint.py", line 1139, in _run_fn_with_dynamo_disabled
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/utils/checkpoint.py", line 1591, in recompute_fn
+    fn(*args, **kwargs)
+  File "./l1/train_qlora.py", line 119, in chunked_loss_from_hidden
+    loss_sum = loss_sum + F.cross_entropy(
+                          ^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/functional.py", line 3504, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 244.00 MiB. GPU 0 has a total capacity of 23.65 GiB of which 253.31 MiB is free. Including non-PyTorch memory, this process has 23.01 GiB memory in use. Of the allocated memory 22.50 GiB is allocated by PyTorch, and 89.40 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+trainable params: 86,556,672 || all params: 9,496,370,416 || trainable%: 0.9115
+EpisodeSFTDataset: 4 episodes from ['data/cosft_libero_jsonl/train.jsonl'] (balance_step_tokens=False, lazy_index=True, visual_aug_prob=0.0, visual_aug_geometric=False)

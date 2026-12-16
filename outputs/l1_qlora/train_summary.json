@@ -1,0 +1,28 @@
+{
+  "steps": 150,
+  "tokens_total": 5256927,
+  "wall_s": 10368.449630538002,
+  "tokens_per_s": 507.01186651057947,
+  "peak_gib": 21.103698253631592,
+  "max_length": 16384,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "loss_chunk": 512,
+  "start_step": 50,
+  "resume_from": "./outputs/l1_qlora/checkpoint-50",
+  "train_jsonl": "./data/cosft_libero_jsonl/train_trunc18.jsonl",
+  "max_samples": 500,
+  "adapter_reload": {
+    "adapter_dir": "./outputs/l1_qlora/final",
+    "lora_param_count": 496,
+    "lora_absmax": 0.019383590668439865,
+    "loss": 14.418353080749512,
+    "logits_shape": [
+      127,
+      248320
+    ],
+    "peak_gib": 11.8768630027771
+  }
+}

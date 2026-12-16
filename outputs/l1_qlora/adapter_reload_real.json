@@ -1,0 +1,9 @@
+{
+  "adapter": "./outputs/l1_qlora/final",
+  "input_tokens": 6588,
+  "supervised_tokens": 618,
+  "loss": 0.26840969920158386,
+  "lora_param_count": 496,
+  "lora_absmax": 0.019383590668439865,
+  "peak_gib": 9.417873859405518
+}

@@ -1,0 +1,484 @@
+[run ] libero_spatial task=0 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t0/tr0 success=True turns=14 exec_steps=106 p50=2459.5ms reason=success
+[LIBERO] 2/10 libero_spatial/t0/tr1 success=True turns=14 exec_steps=114 p50=2505.7ms reason=success
+[LIBERO] 3/10 libero_spatial/t0/tr2 success=True turns=14 exec_steps=123 p50=2507.3ms reason=success
+[LIBERO] 4/10 libero_spatial/t0/tr3 success=True turns=14 exec_steps=110 p50=2505.3ms reason=success
+[LIBERO] 5/10 libero_spatial/t0/tr4 success=True turns=16 exec_steps=121 p50=2707.6ms reason=success
+[LIBERO] 6/10 libero_spatial/t0/tr5 success=True turns=14 exec_steps=116 p50=2512.7ms reason=success
+[LIBERO] 7/10 libero_spatial/t0/tr6 success=True turns=14 exec_steps=107 p50=2542.2ms reason=success
+[LIBERO] 8/10 libero_spatial/t0/tr7 success=True turns=14 exec_steps=113 p50=2546.1ms reason=success
+[LIBERO] 9/10 libero_spatial/t0/tr8 success=True turns=14 exec_steps=106 p50=2505.2ms reason=success
+[LIBERO] 10/10 libero_spatial/t0/tr9 success=True turns=14 exec_steps=114 p50=2539.2ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2657.86 ms / 2559.21 ms (142 turns)
+  Wall Clock     : 400.5 s
+
+[run ] libero_spatial task=1 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t1/tr0 success=True turns=17 exec_steps=166 p50=2861.6ms reason=success
+[LIBERO] 2/10 libero_spatial/t1/tr1 success=True turns=19 exec_steps=174 p50=3020.0ms reason=success
+[LIBERO] 3/10 libero_spatial/t1/tr2 success=True turns=17 exec_steps=164 p50=2861.1ms reason=success
+[LIBERO] 4/10 libero_spatial/t1/tr3 success=True turns=22 exec_steps=195 p50=3262.2ms reason=success
+[LIBERO] 5/10 libero_spatial/t1/tr4 success=True turns=19 exec_steps=174 p50=3171.6ms reason=success
+[LIBERO] 6/10 libero_spatial/t1/tr5 success=True turns=19 exec_steps=173 p50=3317.8ms reason=success
+[LIBERO] 7/10 libero_spatial/t1/tr6 success=True turns=19 exec_steps=178 p50=3232.1ms reason=success
+[LIBERO] 8/10 libero_spatial/t1/tr7 success=True turns=17 exec_steps=169 p50=3128.6ms reason=success
+[LIBERO] 9/10 libero_spatial/t1/tr8 success=True turns=17 exec_steps=160 p50=3144.0ms reason=success
+[LIBERO] 10/10 libero_spatial/t1/tr9 success=True turns=17 exec_steps=157 p50=3124.8ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 3183.22 ms / 3081.43 ms (183 turns)
+  Wall Clock     : 610.5 s
+
+[run ] libero_spatial task=2 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t2/tr0 success=True turns=14 exec_steps=130 p50=2784.7ms reason=success
+[LIBERO] 2/10 libero_spatial/t2/tr1 success=True turns=16 exec_steps=136 p50=2922.3ms reason=success
+[LIBERO] 3/10 libero_spatial/t2/tr2 success=True turns=16 exec_steps=141 p50=2893.4ms reason=success
+[LIBERO] 4/10 libero_spatial/t2/tr3 success=True turns=16 exec_steps=134 p50=2935.1ms reason=success
+[LIBERO] 5/10 libero_spatial/t2/tr4 success=True turns=15 exec_steps=126 p50=2873.0ms reason=success
+[LIBERO] 6/10 libero_spatial/t2/tr5 success=True turns=14 exec_steps=125 p50=2755.7ms reason=success
+[LIBERO] 7/10 libero_spatial/t2/tr6 success=True turns=16 exec_steps=139 p50=2926.4ms reason=success
+[LIBERO] 8/10 libero_spatial/t2/tr7 success=True turns=16 exec_steps=143 p50=2923.0ms reason=success
+[LIBERO] 9/10 libero_spatial/t2/tr8 success=True turns=14 exec_steps=131 p50=2788.5ms reason=success
+[LIBERO] 10/10 libero_spatial/t2/tr9 success=True turns=14 exec_steps=120 p50=2750.2ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2976.91 ms / 2871.62 ms (151 turns)
+  Wall Clock     : 474.6 s
+
+[run ] libero_spatial task=3 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t3/tr0 success=True turns=15 exec_steps=129 p50=2824.6ms reason=success
+[LIBERO] 2/10 libero_spatial/t3/tr1 success=True turns=14 exec_steps=119 p50=2814.4ms reason=success
+[LIBERO] 3/10 libero_spatial/t3/tr2 success=True turns=14 exec_steps=115 p50=2841.0ms reason=success
+[LIBERO] 4/10 libero_spatial/t3/tr3 success=True turns=14 exec_steps=124 p50=2833.1ms reason=success
+[LIBERO] 5/10 libero_spatial/t3/tr4 success=True turns=14 exec_steps=114 p50=2807.6ms reason=success
+[LIBERO] 6/10 libero_spatial/t3/tr5 success=True turns=14 exec_steps=121 p50=2833.8ms reason=success
+[LIBERO] 7/10 libero_spatial/t3/tr6 success=True turns=14 exec_steps=116 p50=2800.1ms reason=success
+[LIBERO] 8/10 libero_spatial/t3/tr7 success=True turns=14 exec_steps=118 p50=2790.6ms reason=success
+[LIBERO] 9/10 libero_spatial/t3/tr8 success=True turns=15 exec_steps=117 p50=2883.4ms reason=success
+[LIBERO] 10/10 libero_spatial/t3/tr9 success=True turns=14 exec_steps=121 p50=2817.0ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2964.20 ms / 2832.16 ms (142 turns)
+  Wall Clock     : 441.5 s
+
+[run ] libero_spatial task=4 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t4/tr0 success=True turns=17 exec_steps=160 p50=3004.7ms reason=success
+[LIBERO] 2/10 libero_spatial/t4/tr1 success=True turns=17 exec_steps=157 p50=3140.3ms reason=success
+[LIBERO] 3/10 libero_spatial/t4/tr2 success=True turns=17 exec_steps=151 p50=3145.2ms reason=success
+[LIBERO] 4/10 libero_spatial/t4/tr3 success=True turns=17 exec_steps=164 p50=3149.3ms reason=success
+[LIBERO] 5/10 libero_spatial/t4/tr4 success=True turns=18 exec_steps=161 p50=3155.6ms reason=success
+[LIBERO] 6/10 libero_spatial/t4/tr5 success=True turns=17 exec_steps=154 p50=3144.0ms reason=success
+[LIBERO] 7/10 libero_spatial/t4/tr6 success=True turns=17 exec_steps=159 p50=3147.0ms reason=success
+[LIBERO] 8/10 libero_spatial/t4/tr7 success=True turns=21 exec_steps=213 p50=3515.6ms reason=success
+[LIBERO] 9/10 libero_spatial/t4/tr8 success=True turns=16 exec_steps=144 p50=2944.0ms reason=success
+[LIBERO] 10/10 libero_spatial/t4/tr9 success=True turns=16 exec_steps=141 p50=2976.7ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 3171.17 ms / 3116.40 ms (173 turns)
+  Wall Clock     : 584.9 s
+
+[run ] libero_spatial task=5 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t5/tr0 success=True turns=15 exec_steps=128 p50=2933.4ms reason=success
+[LIBERO] 2/10 libero_spatial/t5/tr1 success=True turns=15 exec_steps=140 p50=2942.2ms reason=success
+[LIBERO] 3/10 libero_spatial/t5/tr2 success=True turns=16 exec_steps=140 p50=3043.5ms reason=success
+[LIBERO] 4/10 libero_spatial/t5/tr3 success=True turns=15 exec_steps=134 p50=2953.7ms reason=success
+[LIBERO] 5/10 libero_spatial/t5/tr4 success=True turns=15 exec_steps=131 p50=2966.8ms reason=success
+[LIBERO] 6/10 libero_spatial/t5/tr5 success=True turns=16 exec_steps=134 p50=2777.3ms reason=success
+[LIBERO] 7/10 libero_spatial/t5/tr6 success=True turns=15 exec_steps=130 p50=2700.8ms reason=success
+[LIBERO] 8/10 libero_spatial/t5/tr7 success=True turns=15 exec_steps=134 p50=2693.4ms reason=success
+[LIBERO] 9/10 libero_spatial/t5/tr8 success=True turns=15 exec_steps=128 p50=2690.2ms reason=success
+[LIBERO] 10/10 libero_spatial/t5/tr9 success=True turns=16 exec_steps=151 p50=2771.5ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2942.22 ms / 2817.80 ms (153 turns)
+  Wall Clock     : 473.5 s
+
+[run ] libero_spatial task=6 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t6/tr0 success=True turns=19 exec_steps=186 p50=2939.8ms reason=success
+[LIBERO] 2/10 libero_spatial/t6/tr1 success=True turns=19 exec_steps=180 p50=3013.2ms reason=success
+[LIBERO] 3/10 libero_spatial/t6/tr2 success=True turns=17 exec_steps=151 p50=2658.0ms reason=success
+[LIBERO] 4/10 libero_spatial/t6/tr3 success=True turns=17 exec_steps=161 p50=2672.2ms reason=success
+[LIBERO] 5/10 libero_spatial/t6/tr4 success=True turns=15 exec_steps=141 p50=2618.8ms reason=success
+[LIBERO] 6/10 libero_spatial/t6/tr5 success=True turns=18 exec_steps=171 p50=2809.9ms reason=success
+[LIBERO] 7/10 libero_spatial/t6/tr6 success=True turns=19 exec_steps=186 p50=2940.6ms reason=success
+[LIBERO] 8/10 libero_spatial/t6/tr7 success=True turns=17 exec_steps=153 p50=2790.0ms reason=success
+[LIBERO] 9/10 libero_spatial/t6/tr8 success=True turns=19 exec_steps=167 p50=2827.8ms reason=success
+[LIBERO] 10/10 libero_spatial/t6/tr9 success=True turns=20 exec_steps=179 p50=3024.8ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2944.12 ms / 2866.43 ms (180 turns)
+  Wall Clock     : 561.8 s
+
+[run ] libero_spatial task=7 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t7/tr0 success=True turns=16 exec_steps=162 p50=2703.6ms reason=success
+[LIBERO] 2/10 libero_spatial/t7/tr1 success=True turns=17 exec_steps=183 p50=2717.6ms reason=success
+[LIBERO] 3/10 libero_spatial/t7/tr2 success=True turns=17 exec_steps=169 p50=2790.0ms reason=success
+[LIBERO] 4/10 libero_spatial/t7/tr3 success=True turns=17 exec_steps=163 p50=2788.9ms reason=success
+[LIBERO] 5/10 libero_spatial/t7/tr4 success=True turns=17 exec_steps=162 p50=2788.5ms reason=success
+[LIBERO] 6/10 libero_spatial/t7/tr5 success=True turns=18 exec_steps=173 p50=2805.7ms reason=success
+[LIBERO] 7/10 libero_spatial/t7/tr6 success=True turns=17 exec_steps=168 p50=2791.0ms reason=success
+[LIBERO] 8/10 libero_spatial/t7/tr7 success=True turns=17 exec_steps=162 p50=2788.0ms reason=success
+[LIBERO] 9/10 libero_spatial/t7/tr8 success=True turns=17 exec_steps=166 p50=2787.9ms reason=success
+[LIBERO] 10/10 libero_spatial/t7/tr9 success=True turns=17 exec_steps=164 p50=2835.4ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2806.66 ms / 2787.59 ms (170 turns)
+  Wall Clock     : 520.9 s
+
+[run ] libero_spatial task=8 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t8/tr0 success=True turns=16 exec_steps=131 p50=2747.6ms reason=success
+[LIBERO] 2/10 libero_spatial/t8/tr1 success=True turns=16 exec_steps=129 p50=2783.5ms reason=success
+[LIBERO] 3/10 libero_spatial/t8/tr2 success=True turns=15 exec_steps=116 p50=2598.1ms reason=success
+[LIBERO] 4/10 libero_spatial/t8/tr3 success=True turns=15 exec_steps=114 p50=2659.7ms reason=success
+[LIBERO] 5/10 libero_spatial/t8/tr4 success=True turns=16 exec_steps=124 p50=2789.7ms reason=success
+[LIBERO] 6/10 libero_spatial/t8/tr5 success=True turns=15 exec_steps=117 p50=2638.3ms reason=success
+[LIBERO] 7/10 libero_spatial/t8/tr6 success=True turns=15 exec_steps=118 p50=2709.0ms reason=success
+[LIBERO] 8/10 libero_spatial/t8/tr7 success=True turns=16 exec_steps=122 p50=2790.9ms reason=success
+[LIBERO] 9/10 libero_spatial/t8/tr8 success=True turns=16 exec_steps=130 p50=2759.7ms reason=success
+[LIBERO] 10/10 libero_spatial/t8/tr9 success=True turns=15 exec_steps=125 p50=2711.0ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2872.49 ms / 2728.54 ms (155 turns)
+  Wall Clock     : 463.3 s
+
+[run ] libero_spatial task=9 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_spatial/t9/tr0 success=True turns=20 exec_steps=189 p50=3117.4ms reason=success
+[LIBERO] 2/10 libero_spatial/t9/tr1 success=True turns=20 exec_steps=180 p50=3154.4ms reason=success
+[LIBERO] 3/10 libero_spatial/t9/tr2 success=True turns=20 exec_steps=170 p50=3099.2ms reason=success
+[LIBERO] 4/10 libero_spatial/t9/tr3 success=True turns=19 exec_steps=178 p50=3033.6ms reason=success
+[LIBERO] 5/10 libero_spatial/t9/tr4 success=True turns=19 exec_steps=170 p50=3041.6ms reason=success
+[LIBERO] 6/10 libero_spatial/t9/tr5 success=True turns=20 exec_steps=174 p50=3120.6ms reason=success
+[LIBERO] 7/10 libero_spatial/t9/tr6 success=True turns=20 exec_steps=185 p50=3070.8ms reason=success
+[LIBERO] 8/10 libero_spatial/t9/tr7 success=True turns=20 exec_steps=177 p50=3086.9ms reason=success
+[LIBERO] 9/10 libero_spatial/t9/tr8 success=True turns=21 exec_steps=195 p50=3192.0ms reason=success
+[LIBERO] 10/10 libero_spatial/t9/tr9 success=True turns=21 exec_steps=189 p50=3181.4ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_spatial": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 3187.93 ms / 3034.70 ms (200 turns)
+  Wall Clock     : 657.9 s
+
+[run ] libero_object task=0 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t0/tr0 success=True turns=20 exec_steps=169 p50=2993.7ms reason=success
+[LIBERO] 2/10 libero_object/t0/tr1 success=True turns=20 exec_steps=163 p50=2993.0ms reason=success
+[LIBERO] 3/10 libero_object/t0/tr2 success=True turns=20 exec_steps=166 p50=2999.5ms reason=success
+[LIBERO] 4/10 libero_object/t0/tr3 success=True turns=19 exec_steps=158 p50=3241.3ms reason=success
+[LIBERO] 5/10 libero_object/t0/tr4 success=True turns=20 exec_steps=168 p50=2998.5ms reason=success
+[LIBERO] 6/10 libero_object/t0/tr5 success=True turns=20 exec_steps=170 p50=2995.4ms reason=success
+[LIBERO] 7/10 libero_object/t0/tr6 success=True turns=20 exec_steps=163 p50=2990.2ms reason=success
+[LIBERO] 8/10 libero_object/t0/tr7 success=True turns=20 exec_steps=172 p50=2997.8ms reason=success
+[LIBERO] 9/10 libero_object/t0/tr8 success=True turns=20 exec_steps=170 p50=3001.8ms reason=success
+[LIBERO] 10/10 libero_object/t0/tr9 success=True turns=20 exec_steps=170 p50=2989.4ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 3045.72 ms / 2995.55 ms (199 turns)
+  Wall Clock     : 630.1 s
+
+[run ] libero_object task=1 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t1/tr0 success=True turns=20 exec_steps=162 p50=3335.6ms reason=success
+[LIBERO] 2/10 libero_object/t1/tr1 success=True turns=18 exec_steps=146 p50=2907.3ms reason=success
+[LIBERO] 3/10 libero_object/t1/tr2 success=True turns=16 exec_steps=130 p50=2711.1ms reason=success
+[LIBERO] 4/10 libero_object/t1/tr3 success=True turns=18 exec_steps=143 p50=2866.2ms reason=success
+[LIBERO] 5/10 libero_object/t1/tr4 success=True turns=18 exec_steps=146 p50=2866.6ms reason=success
+[LIBERO] 6/10 libero_object/t1/tr5 success=True turns=18 exec_steps=150 p50=2867.2ms reason=success
+[LIBERO] 7/10 libero_object/t1/tr6 success=True turns=16 exec_steps=131 p50=2720.4ms reason=success
+[LIBERO] 8/10 libero_object/t1/tr7 success=True turns=16 exec_steps=129 p50=2979.9ms reason=success
+[LIBERO] 9/10 libero_object/t1/tr8 success=True turns=16 exec_steps=132 p50=2978.1ms reason=success
+[LIBERO] 10/10 libero_object/t1/tr9 success=True turns=16 exec_steps=132 p50=2705.4ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2921.61 ms / 2823.64 ms (172 turns)
+  Wall Clock     : 516.6 s
+
+[run ] libero_object task=2 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t2/tr0 success=True turns=17 exec_steps=137 p50=2859.9ms reason=success
+[LIBERO] 2/10 libero_object/t2/tr1 success=True turns=16 exec_steps=120 p50=2709.1ms reason=success
+[LIBERO] 3/10 libero_object/t2/tr2 success=True turns=19 exec_steps=142 p50=3022.4ms reason=success
+[LIBERO] 4/10 libero_object/t2/tr3 success=True turns=17 exec_steps=135 p50=2862.1ms reason=success
+[LIBERO] 5/10 libero_object/t2/tr4 success=True turns=17 exec_steps=137 p50=2858.5ms reason=success
+[LIBERO] 6/10 libero_object/t2/tr5 success=True turns=19 exec_steps=146 p50=3256.1ms reason=success
+[LIBERO] 7/10 libero_object/t2/tr6 success=True turns=17 exec_steps=129 p50=2792.0ms reason=success
+[LIBERO] 8/10 libero_object/t2/tr7 success=True turns=19 exec_steps=143 p50=2956.3ms reason=success
+[LIBERO] 9/10 libero_object/t2/tr8 success=True turns=17 exec_steps=128 p50=2866.7ms reason=success
+[LIBERO] 10/10 libero_object/t2/tr9 success=True turns=17 exec_steps=131 p50=2863.3ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2956.27 ms / 2852.77 ms (175 turns)
+  Wall Clock     : 530.3 s
+
+[run ] libero_object task=3 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t3/tr0 success=True turns=16 exec_steps=123 p50=2706.8ms reason=success
+[LIBERO] 2/10 libero_object/t3/tr1 success=True turns=16 exec_steps=120 p50=2706.7ms reason=success
+[LIBERO] 3/10 libero_object/t3/tr2 success=True turns=16 exec_steps=128 p50=2707.7ms reason=success
+[LIBERO] 4/10 libero_object/t3/tr3 success=True turns=17 exec_steps=130 p50=2719.7ms reason=success
+[LIBERO] 5/10 libero_object/t3/tr4 success=True turns=16 exec_steps=125 p50=2995.2ms reason=success
+[LIBERO] 6/10 libero_object/t3/tr5 success=True turns=17 exec_steps=127 p50=2882.7ms reason=success
+[LIBERO] 7/10 libero_object/t3/tr6 success=True turns=16 exec_steps=122 p50=2672.2ms reason=success
+[LIBERO] 8/10 libero_object/t3/tr7 success=True turns=16 exec_steps=123 p50=2707.7ms reason=success
+[LIBERO] 9/10 libero_object/t3/tr8 success=True turns=17 exec_steps=130 p50=2721.3ms reason=success
+[LIBERO] 10/10 libero_object/t3/tr9 success=True turns=17 exec_steps=131 p50=2729.5ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2854.49 ms / 2735.37 ms (164 turns)
+  Wall Clock     : 478.0 s
+
+[run ] libero_object task=4 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t4/tr0 success=True turns=19 exec_steps=161 p50=2888.2ms reason=success
+[LIBERO] 2/10 libero_object/t4/tr1 success=True turns=19 exec_steps=157 p50=2814.8ms reason=success
+[LIBERO] 3/10 libero_object/t4/tr2 success=True turns=19 exec_steps=158 p50=2884.2ms reason=success
+[LIBERO] 4/10 libero_object/t4/tr3 success=True turns=19 exec_steps=162 p50=3172.6ms reason=success
+[LIBERO] 5/10 libero_object/t4/tr4 success=True turns=19 exec_steps=151 p50=2881.9ms reason=success
+[LIBERO] 6/10 libero_object/t4/tr5 success=True turns=18 exec_steps=144 p50=2838.0ms reason=success
+[LIBERO] 7/10 libero_object/t4/tr6 success=True turns=19 exec_steps=154 p50=2954.0ms reason=success
+[LIBERO] 8/10 libero_object/t4/tr7 success=True turns=19 exec_steps=153 p50=2885.1ms reason=success
+[LIBERO] 9/10 libero_object/t4/tr8 success=True turns=19 exec_steps=155 p50=2883.2ms reason=success
+[LIBERO] 10/10 libero_object/t4/tr9 success=True turns=19 exec_steps=156 p50=2890.6ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2977.45 ms / 2936.68 ms (189 turns)
+  Wall Clock     : 586.6 s
+
+[run ] libero_object task=5 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t5/tr0 success=True turns=16 exec_steps=128 p50=2742.2ms reason=success
+[LIBERO] 2/10 libero_object/t5/tr1 success=True turns=16 exec_steps=134 p50=2740.3ms reason=success
+[LIBERO] 3/10 libero_object/t5/tr2 success=True turns=16 exec_steps=135 p50=2741.7ms reason=success
+[LIBERO] 4/10 libero_object/t5/tr3 success=True turns=16 exec_steps=130 p50=2740.7ms reason=success
+[LIBERO] 5/10 libero_object/t5/tr4 success=True turns=16 exec_steps=133 p50=2743.8ms reason=success
+[LIBERO] 6/10 libero_object/t5/tr5 success=True turns=17 exec_steps=135 p50=2858.5ms reason=success
+[LIBERO] 7/10 libero_object/t5/tr6 success=True turns=16 exec_steps=131 p50=2744.0ms reason=success
+[LIBERO] 8/10 libero_object/t5/tr7 success=True turns=16 exec_steps=135 p50=2747.6ms reason=success
+[LIBERO] 9/10 libero_object/t5/tr8 success=True turns=16 exec_steps=132 p50=2744.4ms reason=success
+[LIBERO] 10/10 libero_object/t5/tr9 success=True turns=16 exec_steps=131 p50=2741.1ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2792.28 ms / 2675.70 ms (161 turns)
+  Wall Clock     : 461.0 s
+
+[run ] libero_object task=6 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] libero_object_t6_tr0_0 turn 22: Remote end closed connection without response
+[LIBERO] 1/10 libero_object/t6/tr0 success=False turns=22 exec_steps=202 p50=3196.9ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_object_t6_tr1_1 turn 21: Remote end closed connection without response
+[LIBERO] 2/10 libero_object/t6/tr1 success=False turns=21 exec_steps=205 p50=3484.5ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_object_t6_tr2_2 turn 21: Remote end closed connection without response
+[LIBERO] 3/10 libero_object/t6/tr2 success=False turns=21 exec_steps=201 p50=3124.1ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_object_t6_tr3_3 turn 21: Remote end closed connection without response
+[LIBERO] 4/10 libero_object/t6/tr3 success=False turns=21 exec_steps=195 p50=3112.7ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_object_t6_tr4_4 turn 21: Remote end closed connection without response
+[LIBERO] 5/10 libero_object/t6/tr4 success=False turns=21 exec_steps=202 p50=3113.0ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] 6/10 libero_object/t6/tr5 success=True turns=21 exec_steps=198 p50=3121.8ms reason=success
+[LIBERO] 7/10 libero_object/t6/tr6 success=True turns=20 exec_steps=185 p50=2994.9ms reason=success
+[LIBERO] libero_object_t6_tr7_7 turn 21: Remote end closed connection without response
+[LIBERO] 8/10 libero_object/t6/tr7 success=False turns=21 exec_steps=180 p50=3186.6ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] 9/10 libero_object/t6/tr8 success=True turns=20 exec_steps=185 p50=3003.7ms reason=success
+[LIBERO] libero_object_t6_tr9_9 turn 21: Remote end closed connection without response
+[LIBERO] 10/10 libero_object/t6/tr9 success=False turns=21 exec_steps=199 p50=3124.0ms reason=parse_or_infer_error:RemoteDisconnected
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 30.00% (3/10)
+  By Suite       : {"libero_object": {"success": 3, "total": 10, "sr_pct": 30.0}}
+  Warm P50 / Mean: 3248.04 ms / 3115.27 ms (209 turns)
+  Wall Clock     : 705.2 s
+
+[run ] libero_object task=7 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t7/tr0 success=True turns=18 exec_steps=140 p50=2805.3ms reason=success
+[LIBERO] 2/10 libero_object/t7/tr1 success=True turns=18 exec_steps=147 p50=2835.0ms reason=success
+[LIBERO] 3/10 libero_object/t7/tr2 success=True turns=19 exec_steps=149 p50=2950.8ms reason=success
+[LIBERO] 4/10 libero_object/t7/tr3 success=True turns=18 exec_steps=143 p50=2882.6ms reason=success
+[LIBERO] 5/10 libero_object/t7/tr4 success=True turns=17 exec_steps=133 p50=2791.1ms reason=success
+[LIBERO] 6/10 libero_object/t7/tr5 success=True turns=18 exec_steps=139 p50=2871.0ms reason=success
+[LIBERO] 7/10 libero_object/t7/tr6 success=True turns=18 exec_steps=143 p50=2838.9ms reason=success
+[LIBERO] 8/10 libero_object/t7/tr7 success=True turns=17 exec_steps=134 p50=2719.5ms reason=success
+[LIBERO] 9/10 libero_object/t7/tr8 success=True turns=17 exec_steps=135 p50=2788.3ms reason=success
+[LIBERO] 10/10 libero_object/t7/tr9 success=True turns=18 exec_steps=138 p50=2837.2ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2883.00 ms / 2833.06 ms (178 turns)
+  Wall Clock     : 535.1 s
+
+[run ] libero_object task=8 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t8/tr0 success=True turns=20 exec_steps=171 p50=2996.2ms reason=success
+[LIBERO] libero_object_t8_tr1_1 turn 21: Remote end closed connection without response
+[LIBERO] 2/10 libero_object/t8/tr1 success=False turns=21 exec_steps=181 p50=3182.7ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] libero_object_t8_tr2_2 turn 21: Remote end closed connection without response
+[LIBERO] 3/10 libero_object/t8/tr2 success=False turns=21 exec_steps=180 p50=3183.4ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] 4/10 libero_object/t8/tr3 success=True turns=20 exec_steps=174 p50=3001.5ms reason=success
+[LIBERO] 5/10 libero_object/t8/tr4 success=True turns=20 exec_steps=175 p50=3034.2ms reason=success
+[LIBERO] 6/10 libero_object/t8/tr5 success=True turns=20 exec_steps=173 p50=3035.0ms reason=success
+[LIBERO] 7/10 libero_object/t8/tr6 success=True turns=20 exec_steps=177 p50=3035.7ms reason=success
+[LIBERO] 8/10 libero_object/t8/tr7 success=True turns=20 exec_steps=172 p50=2997.1ms reason=success
+[LIBERO] libero_object_t8_tr8_8 turn 21: Remote end closed connection without response
+[LIBERO] 9/10 libero_object/t8/tr8 success=False turns=21 exec_steps=185 p50=3135.8ms reason=parse_or_infer_error:RemoteDisconnected
+[LIBERO] 10/10 libero_object/t8/tr9 success=True turns=20 exec_steps=178 p50=3030.6ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 70.00% (7/10)
+  By Suite       : {"libero_object": {"success": 7, "total": 10, "sr_pct": 70.0}}
+  Warm P50 / Mean: 3116.17 ms / 3039.03 ms (203 turns)
+  Wall Clock     : 658.3 s
+
+[run ] libero_object task=9 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_object/t9/tr0 success=True turns=16 exec_steps=125 p50=2671.7ms reason=success
+[LIBERO] 2/10 libero_object/t9/tr1 success=True turns=16 exec_steps=124 p50=2706.8ms reason=success
+[LIBERO] 3/10 libero_object/t9/tr2 success=True turns=16 exec_steps=122 p50=2704.9ms reason=success
+[LIBERO] 4/10 libero_object/t9/tr3 success=True turns=16 exec_steps=119 p50=2707.4ms reason=success
+[LIBERO] 5/10 libero_object/t9/tr4 success=True turns=16 exec_steps=128 p50=2740.9ms reason=success
+[LIBERO] 6/10 libero_object/t9/tr5 success=True turns=16 exec_steps=127 p50=2707.3ms reason=success
+[LIBERO] 7/10 libero_object/t9/tr6 success=True turns=16 exec_steps=125 p50=2741.5ms reason=success
+[LIBERO] 8/10 libero_object/t9/tr7 success=True turns=16 exec_steps=124 p50=2753.1ms reason=success
+[LIBERO] 9/10 libero_object/t9/tr8 success=True turns=16 exec_steps=122 p50=2709.8ms reason=success
+[LIBERO] 10/10 libero_object/t9/tr9 success=True turns=16 exec_steps=129 p50=2707.2ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_object": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2721.28 ms / 2680.73 ms (160 turns)
+  Wall Clock     : 457.3 s
+
+[run ] libero_goal task=0 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_goal/t0/tr0 success=True turns=12 exec_steps=91 p50=2416.6ms reason=success
+[LIBERO] 2/10 libero_goal/t0/tr1 success=True turns=14 exec_steps=96 p50=2577.9ms reason=success
+[LIBERO] 3/10 libero_goal/t0/tr2 success=True turns=13 exec_steps=91 p50=2534.0ms reason=success
+[LIBERO] 4/10 libero_goal/t0/tr3 success=True turns=16 exec_steps=109 p50=2603.6ms reason=success
+[LIBERO] 5/10 libero_goal/t0/tr4 success=True turns=14 exec_steps=99 p50=2478.0ms reason=success
+[LIBERO] 6/10 libero_goal/t0/tr5 success=True turns=12 exec_steps=90 p50=2417.1ms reason=success
+[LIBERO] 7/10 libero_goal/t0/tr6 success=True turns=14 exec_steps=100 p50=2578.2ms reason=success
+[LIBERO] 8/10 libero_goal/t0/tr7 success=True turns=12 exec_steps=91 p50=2415.0ms reason=success
+[LIBERO] 9/10 libero_goal/t0/tr8 success=True turns=14 exec_steps=98 p50=2475.6ms reason=success
+[LIBERO] 10/10 libero_goal/t0/tr9 success=True turns=14 exec_steps=100 p50=2614.0ms reason=success
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 100.00% (10/10)
+  By Suite       : {"libero_goal": {"success": 10, "total": 10, "sr_pct": 100.0}}
+  Warm P50 / Mean: 2533.93 ms / 2518.01 ms (135 turns)
+  Wall Clock     : 369.0 s
+
+[run ] libero_goal task=1 trials=10
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] 1/10 libero_goal/t1/tr0 success=True turns=14 exec_steps=105 p50=2546.9ms reason=success
+[LIBERO] 2/10 libero_goal/t1/tr1 success=True turns=17 exec_steps=120 p50=2858.6ms reason=success
+[LIBERO] 3/10 libero_goal/t1/tr2 success=True turns=15 exec_steps=108 p50=2689.6ms reason=success
+[LIBERO] 4/10 libero_goal/t1/tr3 success=True turns=14 exec_steps=104 p50=2572.9ms reason=success
+[LIBERO] 5/10 libero_goal/t1/tr4 success=True turns=14 exec_steps=104 p50=2513.7ms reason=success
+[LIBERO] 6/10 libero_goal/t1/tr5 success=True turns=16 exec_steps=120 p50=2651.7ms reason=success
+[LIBERO] 7/10 libero_goal/t1/tr6 success=True turns=15 exec_steps=115 p50=2696.7ms reason=success

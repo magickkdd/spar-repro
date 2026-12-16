@@ -1,0 +1,16 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/760 [00:00<04:26,  2.85it/s]
+Loading weights:   6%|▌         | 42/760 [00:00<00:05, 119.70it/s]
+Loading weights:  11%|█         | 80/760 [00:00<00:03, 194.00it/s]
+Loading weights:  16%|█▌        | 120/760 [00:00<00:02, 248.81it/s]
+Loading weights:  20%|██        | 153/760 [00:00<00:02, 266.17it/s]
+Loading weights:  26%|██▌       | 199/760 [00:00<00:01, 321.43it/s]
+Loading weights:  31%|███       | 236/760 [00:00<00:01, 328.17it/s]
+Loading weights:  36%|███▌      | 272/760 [00:01<00:01, 333.26it/s]
+Loading weights:  41%|████      | 308/760 [00:01<00:01, 325.47it/s]
+Loading weights:  45%|████▌     | 344/760 [00:01<00:01, 319.43it/s]
+Loading weights:  51%|█████     | 384/760 [00:01<00:01, 332.09it/s]
+Loading weights:  55%|█████▌    | 418/760 [00:01<00:01, 331.88it/s]
+Loading weights: 100%|██████████| 760/760 [00:01<00:00, 467.33it/s]

@@ -1,0 +1,14 @@
+[run ] libero_spatial task=4 trials=1
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python .venv/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[LIBERO] libero_spatial_t4_tr0_0 turn 48: Remote end closed connection without response
+[LIBERO] 1/1 libero_spatial/t4/tr0 success=False turns=48 exec_steps=183 p50=9843.4ms reason=parse_or_infer_error:RemoteDisconnected
+
+=== LIBERO CLOSED-LOOP SUMMARY ===
+  Overall SR     : 0.00% (0/1)
+  By Suite       : {"libero_spatial": {"success": 0, "total": 1, "sr_pct": 0.0}}
+  Warm P50 / Mean: 9911.91 ms / 9988.11 ms (48 turns)
+  Wall Clock     : 494.8 s
+

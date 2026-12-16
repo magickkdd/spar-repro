@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "./scripts/hf_openai_server.py", line 41, in <module>
+    model = dispatch_model(model, device_map=device_map)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/accelerate/big_modeling.py", line 430, in dispatch_model
+    attach_align_device_hook_on_blocks(
+  File ".venv/lib/python3.11/site-packages/accelerate/hooks.py", line 704, in attach_align_device_hook_on_blocks
+    attach_align_device_hook_on_blocks(
+  File ".venv/lib/python3.11/site-packages/accelerate/hooks.py", line 704, in attach_align_device_hook_on_blocks
+    attach_align_device_hook_on_blocks(
+  File ".venv/lib/python3.11/site-packages/accelerate/hooks.py", line 662, in attach_align_device_hook_on_blocks
+    add_hook_to_module(module, hook)
+  File ".venv/lib/python3.11/site-packages/accelerate/hooks.py", line 176, in add_hook_to_module
+    module = hook.init_hook(module)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/accelerate/hooks.py", line 301, in init_hook
+    set_module_tensor_to_device(module, name, self.execution_device, tied_params_map=self.tied_params_map)
+  File ".venv/lib/python3.11/site-packages/accelerate/utils/modeling.py", line 334, in set_module_tensor_to_device
+    new_value = old_value.to(device, non_blocking=non_blocking)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

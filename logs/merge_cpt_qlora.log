@@ -1,0 +1,10 @@
+merged lora_modules=0 params=9409813744 dtype=torch.bfloat16 elapsed=10.8s
+{
+  "base": "./models/SPAR-9B-CPT",
+  "adapter": "./outputs/l1_qlora/final",
+  "out": "./models/SPAR-9B-CPT-QLoRA-Merged",
+  "lora_modules_remaining": 0,
+  "param_count": 9409813744,
+  "dtype": "torch.bfloat16",
+  "elapsed_s": 16.94999623298645
+}

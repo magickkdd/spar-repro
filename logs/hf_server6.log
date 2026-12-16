@@ -1,0 +1,18 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/760 [00:00<03:59,  3.17it/s]
+Loading weights:   6%|▌         | 43/760 [00:00<00:05, 129.95it/s]
+Loading weights:  11%|█▏        | 87/760 [00:00<00:03, 218.12it/s]
+Loading weights:  17%|█▋        | 130/760 [00:00<00:02, 280.96it/s]
+Loading weights:  22%|██▏       | 166/760 [00:00<00:01, 299.86it/s]
+Loading weights:  27%|██▋       | 205/760 [00:00<00:01, 321.98it/s]
+Loading weights:  33%|███▎      | 249/760 [00:00<00:01, 353.58it/s]
+Loading weights:  38%|███▊      | 288/760 [00:01<00:01, 345.43it/s]
+Loading weights:  43%|████▎     | 328/760 [00:01<00:01, 357.30it/s]
+Loading weights:  48%|████▊     | 366/760 [00:01<00:01, 343.96it/s]
+Loading weights:  54%|█████▍    | 413/760 [00:01<00:00, 378.59it/s]
+Loading weights:  90%|████████▉ | 681/760 [00:01<00:00, 1033.92it/s]
+Loading weights: 100%|██████████| 760/760 [00:01<00:00, 503.22it/s] 
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.

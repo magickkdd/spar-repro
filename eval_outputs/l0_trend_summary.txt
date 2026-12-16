@@ -1,0 +1,7 @@
+files=40 episodes=400
+libero_10          99/ 100 = 99.00%
+libero_goal        99/ 100 = 99.00%
+libero_object     100/ 100 = 100.00%
+libero_spatial    100/ 100 = 100.00%
+overall           398/ 400 = 99.50%
+turn_latency_ms n=8399 p50=2770.5 p95=4030.3 mean=2732.5

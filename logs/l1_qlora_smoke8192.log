@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./l1/train_qlora.py", line 403, in <module>
+    main()
+  File "./l1/train_qlora.py", line 307, in main
+    for batch in loader:
+  File ".venv/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 741, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 801, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "./spar-main/spar/training/sft_dataset.py", line 323, in __getitem__
+    raise ValueError(f"no episode fits max_length={self.max_length}")
+ValueError: no episode fits max_length=8192
+trainable params: 86,556,672 || all params: 9,496,370,416 || trainable%: 0.9115
+EpisodeSFTDataset: 4 episodes from ['data/cosft_libero_jsonl/train.jsonl'] (balance_step_tokens=False, lazy_index=True, visual_aug_prob=0.0, visual_aug_geometric=False)

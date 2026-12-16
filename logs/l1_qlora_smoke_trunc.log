@@ -1,0 +1,5 @@
+gradient_checkpointing True
+trainable params: 86,556,672 || all params: 9,496,370,416 || trainable%: 0.9115
+EpisodeSFTDataset: 4 episodes from ['data/cosft_libero_jsonl/train_trunc18.jsonl'] (balance_step_tokens=False, lazy_index=True, visual_aug_prob=0.0, visual_aug_geometric=False)
+step=1 loss=0.3078 lr=1.00e-04 grad_norm=0.496 peak_gib=20.84 tokens_per_s=513.8 step_s=12.8 elapsed_s=12.9
+done steps=1 tokens_total=6591 tokens_per_s=458.4 peak_gib=20.84 wall_s=14.4

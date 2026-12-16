@@ -1,0 +1,94 @@
+gradient_checkpointing True
+trainable params: 86,556,672 || all params: 9,496,370,416 || trainable%: 0.9115
+EpisodeSFTDataset: 500 episodes from ['./data/cosft_libero_jsonl/train_trunc18.jsonl'] (balance_step_tokens=False, lazy_index=True, visual_aug_prob=0.0, visual_aug_geometric=False)
+step=1 loss=0.3267 lr=2.00e-05 grad_norm=0.385 peak_gib=21.16 tokens_per_s=518.2 step_s=101.6 elapsed_s=101.7
+step=2 loss=0.3283 lr=3.00e-05 grad_norm=0.421 peak_gib=21.82 tokens_per_s=518.3 step_s=101.5 elapsed_s=203.2
+step=3 loss=0.3181 lr=4.00e-05 grad_norm=0.291 peak_gib=21.82 tokens_per_s=517.9 step_s=101.6 elapsed_s=304.9
+step=4 loss=0.2795 lr=5.00e-05 grad_norm=0.170 peak_gib=21.82 tokens_per_s=517.7 step_s=101.7 elapsed_s=406.7
+step=5 loss=0.2979 lr=6.00e-05 grad_norm=0.153 peak_gib=21.82 tokens_per_s=519.0 step_s=101.4 elapsed_s=508.1
+step=6 loss=0.2999 lr=7.00e-05 grad_norm=0.160 peak_gib=21.82 tokens_per_s=518.8 step_s=101.5 elapsed_s=609.6
+step=7 loss=0.3041 lr=8.00e-05 grad_norm=0.152 peak_gib=21.82 tokens_per_s=518.8 step_s=101.6 elapsed_s=711.2
+step=8 loss=0.2851 lr=9.00e-05 grad_norm=0.150 peak_gib=21.82 tokens_per_s=517.4 step_s=101.7 elapsed_s=813.0
+step=9 loss=0.2948 lr=1.00e-04 grad_norm=0.131 peak_gib=21.82 tokens_per_s=517.8 step_s=101.6 elapsed_s=914.7
+step=10 loss=0.2976 lr=1.00e-04 grad_norm=0.109 peak_gib=21.82 tokens_per_s=519.3 step_s=101.4 elapsed_s=1016.2
+step=11 loss=0.2838 lr=1.00e-04 grad_norm=0.106 peak_gib=21.82 tokens_per_s=519.7 step_s=101.4 elapsed_s=1117.6
+step=12 loss=0.2759 lr=9.99e-05 grad_norm=0.086 peak_gib=21.82 tokens_per_s=517.0 step_s=101.7 elapsed_s=1219.4
+step=13 loss=0.2858 lr=9.99e-05 grad_norm=0.088 peak_gib=21.82 tokens_per_s=511.5 step_s=103.0 elapsed_s=1322.5
+step=14 loss=0.2808 lr=9.98e-05 grad_norm=0.086 peak_gib=21.82 tokens_per_s=518.3 step_s=101.5 elapsed_s=1424.0
+step=15 loss=0.2718 lr=9.97e-05 grad_norm=0.078 peak_gib=21.82 tokens_per_s=515.5 step_s=102.2 elapsed_s=1527.2
+step=16 loss=0.2990 lr=9.95e-05 grad_norm=0.075 peak_gib=21.82 tokens_per_s=518.7 step_s=101.6 elapsed_s=1628.8
+step=17 loss=0.2671 lr=9.94e-05 grad_norm=0.078 peak_gib=21.82 tokens_per_s=470.6 step_s=111.9 elapsed_s=1740.8
+step=18 loss=0.2802 lr=9.92e-05 grad_norm=0.078 peak_gib=21.82 tokens_per_s=476.0 step_s=110.7 elapsed_s=1852.3
+step=19 loss=0.2858 lr=9.90e-05 grad_norm=0.080 peak_gib=21.82 tokens_per_s=518.9 step_s=101.4 elapsed_s=1954.1
+step=20 loss=0.2942 lr=9.87e-05 grad_norm=0.075 peak_gib=21.82 tokens_per_s=517.2 step_s=101.8 elapsed_s=2055.9
+step=21 loss=0.2823 lr=9.85e-05 grad_norm=0.080 peak_gib=21.82 tokens_per_s=519.2 step_s=101.4 elapsed_s=2157.4
+step=22 loss=0.2904 lr=9.82e-05 grad_norm=0.097 peak_gib=21.82 tokens_per_s=516.8 step_s=101.7 elapsed_s=2259.2
+step=23 loss=0.2660 lr=9.79e-05 grad_norm=0.083 peak_gib=21.82 tokens_per_s=518.4 step_s=101.6 elapsed_s=2360.8
+step=24 loss=0.2772 lr=9.76e-05 grad_norm=0.077 peak_gib=21.82 tokens_per_s=520.3 step_s=101.2 elapsed_s=2462.0
+step=25 loss=0.2778 lr=9.72e-05 grad_norm=0.080 peak_gib=21.82 tokens_per_s=518.6 step_s=101.6 elapsed_s=2563.7
+step=26 loss=0.2783 lr=9.68e-05 grad_norm=0.076 peak_gib=21.82 tokens_per_s=436.4 step_s=119.0 elapsed_s=2682.8
+step=27 loss=0.2813 lr=9.64e-05 grad_norm=0.082 peak_gib=21.82 tokens_per_s=479.1 step_s=110.1 elapsed_s=2792.9
+step=28 loss=0.2789 lr=9.60e-05 grad_norm=0.104 peak_gib=21.82 tokens_per_s=502.4 step_s=104.7 elapsed_s=2897.7
+step=29 loss=0.2868 lr=9.55e-05 grad_norm=0.077 peak_gib=21.82 tokens_per_s=519.3 step_s=101.3 elapsed_s=2999.1
+step=30 loss=0.2822 lr=9.50e-05 grad_norm=0.071 peak_gib=21.82 tokens_per_s=515.6 step_s=102.1 elapsed_s=3101.2
+step=31 loss=0.2805 lr=9.46e-05 grad_norm=0.076 peak_gib=21.82 tokens_per_s=503.3 step_s=102.0 elapsed_s=3203.3
+step=32 loss=0.2895 lr=9.40e-05 grad_norm=0.069 peak_gib=21.82 tokens_per_s=499.5 step_s=105.5 elapsed_s=3308.9
+step=33 loss=0.2836 lr=9.35e-05 grad_norm=0.068 peak_gib=21.82 tokens_per_s=469.7 step_s=112.2 elapsed_s=3421.1
+step=34 loss=0.2792 lr=9.29e-05 grad_norm=0.068 peak_gib=21.82 tokens_per_s=480.3 step_s=109.7 elapsed_s=3531.8
+step=35 loss=0.2764 lr=9.23e-05 grad_norm=0.081 peak_gib=21.82 tokens_per_s=501.5 step_s=105.1 elapsed_s=3637.0
+step=36 loss=0.2728 lr=9.17e-05 grad_norm=0.072 peak_gib=21.82 tokens_per_s=518.2 step_s=101.6 elapsed_s=3738.6
+step=37 loss=0.2690 lr=9.11e-05 grad_norm=0.076 peak_gib=21.82 tokens_per_s=498.7 step_s=105.5 elapsed_s=3844.3
+step=38 loss=0.2638 lr=9.05e-05 grad_norm=0.070 peak_gib=21.82 tokens_per_s=482.8 step_s=107.7 elapsed_s=3953.0
+step=39 loss=0.2763 lr=8.98e-05 grad_norm=0.077 peak_gib=21.82 tokens_per_s=505.1 step_s=104.3 elapsed_s=4057.5
+step=40 loss=0.2743 lr=8.91e-05 grad_norm=0.077 peak_gib=21.82 tokens_per_s=500.0 step_s=105.3 elapsed_s=4163.4
+step=41 loss=0.2641 lr=8.84e-05 grad_norm=0.082 peak_gib=21.82 tokens_per_s=504.0 step_s=104.4 elapsed_s=4268.6
+step=42 loss=0.2544 lr=8.77e-05 grad_norm=0.085 peak_gib=21.82 tokens_per_s=482.0 step_s=107.6 elapsed_s=4377.2
+step=43 loss=0.2800 lr=8.69e-05 grad_norm=0.089 peak_gib=21.82 tokens_per_s=450.9 step_s=116.8 elapsed_s=4494.6
+step=44 loss=0.2628 lr=8.61e-05 grad_norm=0.111 peak_gib=21.82 tokens_per_s=459.1 step_s=114.7 elapsed_s=4612.6
+step=45 loss=0.2768 lr=8.54e-05 grad_norm=0.096 peak_gib=21.82 tokens_per_s=454.9 step_s=115.8 elapsed_s=4730.1
+step=46 loss=0.2629 lr=8.46e-05 grad_norm=0.086 peak_gib=21.82 tokens_per_s=442.1 step_s=119.2 elapsed_s=4851.6
+step=47 loss=0.2580 lr=8.37e-05 grad_norm=0.087 peak_gib=21.82 tokens_per_s=443.9 step_s=118.6 elapsed_s=4972.6
+step=48 loss=0.2742 lr=8.29e-05 grad_norm=0.109 peak_gib=21.82 tokens_per_s=444.0 step_s=118.6 elapsed_s=5093.5
+step=49 loss=0.2510 lr=8.20e-05 grad_norm=0.092 peak_gib=21.82 tokens_per_s=427.8 step_s=123.1 elapsed_s=5219.5
+step=50 loss=0.2648 lr=8.12e-05 grad_norm=0.079 peak_gib=21.82 tokens_per_s=439.7 step_s=119.7 elapsed_s=5342.3
+step=51 loss=0.2546 lr=8.03e-05 grad_norm=0.095 peak_gib=21.82 tokens_per_s=441.0 step_s=119.4 elapsed_s=5464.5
+step=52 loss=0.2694 lr=7.94e-05 grad_norm=0.087 peak_gib=21.82 tokens_per_s=435.8 step_s=120.7 elapsed_s=5588.1
+step=53 loss=0.2763 lr=7.85e-05 grad_norm=0.107 peak_gib=21.82 tokens_per_s=470.7 step_s=111.9 elapsed_s=5702.8
+step=54 loss=0.2659 lr=7.75e-05 grad_norm=0.090 peak_gib=21.82 tokens_per_s=461.6 step_s=114.2 elapsed_s=5818.3
+step=55 loss=0.2786 lr=7.66e-05 grad_norm=0.079 peak_gib=21.82 tokens_per_s=439.3 step_s=116.8 elapsed_s=5936.3
+step=56 loss=0.2482 lr=7.56e-05 grad_norm=0.074 peak_gib=21.82 tokens_per_s=428.7 step_s=122.8 elapsed_s=6061.2
+step=57 loss=0.2534 lr=7.47e-05 grad_norm=0.076 peak_gib=21.82 tokens_per_s=479.8 step_s=109.6 elapsed_s=6173.7
+step=58 loss=0.2646 lr=7.37e-05 grad_norm=0.079 peak_gib=21.82 tokens_per_s=485.6 step_s=108.4 elapsed_s=6282.2
+step=59 loss=0.2664 lr=7.27e-05 grad_norm=0.087 peak_gib=21.82 tokens_per_s=499.5 step_s=105.4 elapsed_s=6388.5
+step=60 loss=0.2719 lr=7.17e-05 grad_norm=0.091 peak_gib=21.82 tokens_per_s=496.1 step_s=106.2 elapsed_s=6494.7
+step=61 loss=0.2808 lr=7.07e-05 grad_norm=0.082 peak_gib=21.82 tokens_per_s=479.5 step_s=109.9 elapsed_s=6605.6
+step=62 loss=0.2728 lr=6.97e-05 grad_norm=0.096 peak_gib=21.82 tokens_per_s=437.9 step_s=120.3 elapsed_s=6726.3
+step=63 loss=0.2570 lr=6.86e-05 grad_norm=0.076 peak_gib=21.82 tokens_per_s=427.3 step_s=123.1 elapsed_s=6852.5
+step=64 loss=0.2709 lr=6.76e-05 grad_norm=0.080 peak_gib=21.82 tokens_per_s=446.5 step_s=118.1 elapsed_s=6973.6
+step=65 loss=0.2689 lr=6.65e-05 grad_norm=0.088 peak_gib=21.82 tokens_per_s=437.0 step_s=120.6 elapsed_s=7097.3
+step=66 loss=0.2430 lr=6.55e-05 grad_norm=0.105 peak_gib=21.82 tokens_per_s=436.4 step_s=120.5 elapsed_s=7220.3
+step=67 loss=0.2659 lr=6.44e-05 grad_norm=0.100 peak_gib=21.82 tokens_per_s=450.9 step_s=116.9 elapsed_s=7340.1
+step=68 loss=0.2659 lr=6.33e-05 grad_norm=0.097 peak_gib=21.82 tokens_per_s=435.0 step_s=121.1 elapsed_s=7463.5
+step=69 loss=0.2560 lr=6.22e-05 grad_norm=0.092 peak_gib=21.82 tokens_per_s=440.8 step_s=119.3 elapsed_s=7585.5
+step=70 loss=0.2736 lr=6.11e-05 grad_norm=0.090 peak_gib=21.82 tokens_per_s=517.2 step_s=101.9 elapsed_s=7687.5
+step=71 loss=0.2405 lr=6.00e-05 grad_norm=0.087 peak_gib=21.82 tokens_per_s=519.1 step_s=101.3 elapsed_s=7788.8
+step=72 loss=0.2580 lr=5.89e-05 grad_norm=0.100 peak_gib=21.82 tokens_per_s=516.8 step_s=102.0 elapsed_s=7890.9
+step=73 loss=0.2664 lr=5.78e-05 grad_norm=0.103 peak_gib=21.82 tokens_per_s=517.2 step_s=101.8 elapsed_s=7992.7
+step=74 loss=0.2627 lr=5.67e-05 grad_norm=0.099 peak_gib=21.82 tokens_per_s=517.0 step_s=102.0 elapsed_s=8094.7
+step=75 loss=0.2479 lr=5.56e-05 grad_norm=0.113 peak_gib=21.82 tokens_per_s=518.7 step_s=101.5 elapsed_s=8196.3
+step=76 loss=0.2482 lr=5.45e-05 grad_norm=0.101 peak_gib=21.82 tokens_per_s=517.3 step_s=101.7 elapsed_s=8298.1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./l1/train_qlora.py", line 430, in <module>
+    main()
+  File "./l1/train_qlora.py", line 346, in main
+    loss.backward()
+  File ".venv/lib/python3.11/site-packages/torch/_tensor.py", line 630, in backward
+    torch.autograd.backward(
+  File ".venv/lib/python3.11/site-packages/torch/autograd/__init__.py", line 364, in backward
+    _engine_run_backward(
+  File ".venv/lib/python3.11/site-packages/torch/autograd/graph.py", line 865, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 970.00 MiB. GPU 0 has a total capacity of 23.65 GiB of which 743.56 MiB is free. Including non-PyTorch memory, this process has 21.77 GiB memory in use. Process 236395 has 768.00 MiB memory in use. Of the allocated memory 20.85 GiB is allocated by PyTorch, and 516.59 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

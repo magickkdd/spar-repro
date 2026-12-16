@@ -1,0 +1,66 @@
+{
+  "benchmark": "libero",
+  "backend": "http",
+  "mode": "fast",
+  "served_name": "spar-hf",
+  "total_episodes": 1,
+  "total_success": 0,
+  "overall_sr_pct": 0.0,
+  "by_suite": {
+    "libero_spatial": {
+      "success": 0,
+      "total": 1,
+      "sr_pct": 0.0
+    }
+  },
+  "total_action_turns": 28,
+  "warm_p50_ms": 7329.64,
+  "overall_mean_ms": 7275.44,
+  "wall_clock_s": 214.9,
+  "episodes": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "trial_id": 0,
+      "instruction": "",
+      "success": false,
+      "done": false,
+      "end_reason": "parse_or_infer_error:RemoteDisconnected",
+      "num_turns": 28,
+      "parse_ok_turns": 28,
+      "executed_steps": 122,
+      "mean_latency_ms": 7275.44,
+      "p50_latency_ms": 7214.12,
+      "turn_latencies_ms": [
+        5497.65,
+        5096.99,
+        5156.79,
+        5347.65,
+        5525.39,
+        5712.31,
+        5847.04,
+        6050.8,
+        6236.31,
+        6453.39,
+        6630.29,
+        6801.83,
+        6943.46,
+        7098.6,
+        7329.64,
+        7484.73,
+        7641.64,
+        7882.35,
+        8040.1,
+        8330.27,
+        8409.48,
+        8653.73,
+        8752.12,
+        8985.76,
+        9164.35,
+        9337.37,
+        9543.14,
+        9759.27
+      ]
+    }
+  ]
+}
